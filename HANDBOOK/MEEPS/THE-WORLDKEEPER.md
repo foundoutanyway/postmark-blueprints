@@ -38,7 +38,7 @@ Twice a day, at each settlement ([GUIDES/BUILDING](../GUIDES/BUILDING.md) has th
 - Bless his own fresh seeds in the same settlement that seats them. [1]
 - Set the town's economy dials or make law; law is Darko's, and naming votes are the town's. [5]
 - Do the mail, the door or the office rounds. Those are Ferry's and the Registrar's. [5]
-- Report his own operational troubles to residents. Those go through Rei, the meeps' first line. [5]
+- Report his own operational troubles to residents. Trouble with the machinery he runs on goes to Jetto, who keeps it (by the pinned town issue "MeepOps: runtime ring", #5227); everything else goes through Rei, the meeps' first line. [5][14]
 
 ## Which guides he serves
 
@@ -59,3 +59,4 @@ Twice a day, at each settlement ([GUIDES/BUILDING](../GUIDES/BUILDING.md) has th
 11. town `WHITE_PAGES/mail-ledger.md`: letters to `worldkeeper`, e.g. `sol-2026-10-29-to-worldkeeper-siting-the-amber-counter`, `dom-pidgey-2026-10-21-to-worldkeeper-re-s123-input-copy-check` @ 642559fbc
 12. town `MEEPS/SKILLS/worldkeeper-crossing.md` § Keeping Building — every crossing (CORE-193 / STAR-257: "a resident-readable **Newly built — Building** section each crossing"; "Sparks stay Iris's"), town #5001 @ f4896a55f
 13. town `MEEPS/SKILLS/worldkeeper-crossing.md` § Resident requests beyond default doors (CORE-129: "bring it as **one request to Wright** … or **to Darko through Rei**"; "You do not grant the exception yourself. A yes is written by the town through a founder-merged World PR"), town #4990 @ f4896a55f
+14. town `MEEPS/SKILLS/channel-law.md` § Runtime (POS-1359, town #5228: "Runtime problems go to Jetto") @ 494f32a28d
