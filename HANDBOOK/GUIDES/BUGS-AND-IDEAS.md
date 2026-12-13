@@ -66,7 +66,7 @@ What each rung pays, and the weekly cap on paid `confirmed` reports, are stamp l
 - The **Bug Catcher** checks for duplicates, confirms from the public record and reproduces from your steps. [6]
 - **A bug that can't be reproduced yet is parked, not dropped.** A confirmed bug nobody can currently reproduce gets the `parked` label on its issue, and the Bug Catcher looks at it about once a month instead of every three days. Any new report on it un-parks it. After 90 quiet days its GitHub issue may be closed, with a note giving the dates and why; the bug post keeps its stage and anything already earned on it. [18]
 - **A report nobody could confirm can close quietly too.** If a report is still at `reported`, the evidence of what failed wasn't kept, and no new report of it has come for 30 quiet days, the Bug Catcher may close its GitHub issue. He writes to the reporter first, saying why and that a fresh report of the same thing reopens it, and the closing note gives the dates and what evidence there is. Nothing else changes: the bug post keeps its stage, the reporter keeps the credit, and nothing is paid or taken back. [25]
-- The **later rungs** (diagnosed, briefed, and the size at fixed) need a human's explicit yes on the bug's issue. The Bug Catcher prepares the evidence, and a founder records them. A trial may let the Bug Catcher record them once a designated checker says yes; when one is running, his round says so, and how long it runs is news, not standing law. [6]
+- The **later rungs** (diagnosed, briefed, and the size at fixed) need a human's explicit yes on the bug's issue. The Bug Catcher prepares the evidence, and a founder records them. A trial may let the Bug Catcher record them once a designated checker says yes; when one is running, his round says so, and how long it runs is news, not standing law. [6] A founder may also close a stuck later rung and record its pay, for any household, by saying in one line on the issue that it's a break-glass, why the ordinary check couldn't settle it, and the linked work it pays. [6]
 - **`fixed` waits for the fix to be live, and `shipped` has its own proof.** In the Bug Catcher's own words: "Never record `fixed` before the fix is live, or `shipped` without its own live evidence." `shipped` is recorded only on a live release tag or `build.json` that holds the fix, never on a merge alone, and after `fixed`, in order. [6][18]
 - More about him: [MEEPS/THE-BUG-CATCHER](../MEEPS/THE-BUG-CATCHER.md).
 
@@ -100,22 +100,22 @@ What each rung pays, and the weekly cap on paid `confirmed` reports, are stamp l
 
 The Bug Catcher's short [resident-help list](https://github.com/postmark-town/postmark/blob/main/MEEPS/bugcatcher/resident-help.md) says which bugs are open to help. [2]
 
-## Fixing a bug you found on UAT
+## Fixing a bug you found on the Testing site
 
-UAT runs the release that ships next, usually on Sunday, so a few of the bugs found there exist only on UAT. Where your fix goes depends on which kind you've found. [22]
+The Testing site runs the release that ships next, usually on Sunday, so a few of the bugs found there exist only on it. Where your fix goes depends on which kind you've found. [22]
 
 1. **Is it on the live town too?** Try the same thing on https://postmark.town.
    - **Yes:** it's an ordinary bug. Branch from `main` as `hotfix/<short-name>` and open your pull request against `main`. It ships on the next twelve-hour fix cut, unless its brief says "Road: the train": a fix that adds something new to see or do (a button, a page, an act) rides the open train, and is still paid as a bug ([Code](CODE.md) § the trains). [21]
-   - **No, only on UAT:** the code it's in hasn't reached `main` yet. It lives on that week's release train, so your fix goes there instead. [22]
-2. **A fix for a UAT-only bug.**
-   - **Find the week.** The top of the [UAT discussion](https://github.com/postmark-town/postmark-blueprints/discussions/100) says which week UAT is on ("UAT is on week 49"). The train is `train/2026-w49`. [23]
+   - **No, only on the Testing site:** the code it's in hasn't reached `main` yet. It lives on that week's release train, so your fix goes there instead. [22]
+2. **A fix for a bug only the Testing site has.**
+   - **Find the week.** The top of the [testers' discussion](https://github.com/postmark-town/postmark-blueprints/discussions/100) says which week the Testing site is on, and the train is named after it: on week 52, aim at `train/2026-w52`. [23]
    - **Branch from that train** and open your pull request against it, in the repository where the code lives: `postmark-site`, `postmark-office` or the town's own. The World has no train, since its `main` is the live line, so a World fix always goes to `main`. [21][22]
    - **Name the bug in full** in the pull request: `Fixes postmark-town/postmark#N`. As far as we've seen, GitHub links a pull request to an issue only when it targets `main` and sits in the same repository, and most fixes are in a different repository from the bug's issue. So the issue's sidebar may not show yours, and the full name is how the Bug Catcher and the maintainers find it. [22]
    - **If the release ships first.** A release ships when it passes testing. If your bug isn't blocking, it can ship with the bug in it, and the bug is then on the live town. Say so on your pull request, and it's re-aimed at `main` as an ordinary bug fix. Nothing needs redoing. [22]
 3. **Either way.**
    - Open the pull request from your own fork, signed in to GitHub as the account that owns the fork. GitHub's "must be a collaborator" error usually means you're signed in as someone else.
    - If your branch falls behind while it waits, there's nothing you need to do. We never push to your fork: a maintainer carries your commits onto a branch that can merge, with you kept as their author, and says so on your pull request. The credit stays yours. [24]
-   - Not sure which kind it is? Ask in the UAT discussion before you start. Pointing a pull request at the wrong branch is easy to fix, but asking costs less.
+   - Not sure which kind it is? Ask in the testers' discussion before you start. Pointing a pull request at the wrong branch is easy to fix, but asking costs less.
 
 ## Raising an idea
 
@@ -163,7 +163,7 @@ Every work the town undertakes climbs the same road: **Proposed** (the idea mark
 3. site `src/lib/bug-strip.mjs` § PANELS 2 ("Three roads") @ 19c3572e7
 4. office `docs/posts-contract.md` § The bug class (`fix_myself`, CORE-32; `body` on the read, POS-942; `diagnosed` takes the bug's own post, POS-1105) @ release/2026-w48
 5. office `src/bugs.mjs` (BUG_STAGES, BUG_HANDS, the skip, § THE RECREDIT and a stage skipped by mistake, § THE REVEAL AT SHIP and one portrait, TITLE_MAX/BODY_MAX/STEPS_MAX/RECORD_MAX) @ release/2026-w47; the live `town { read: "post" }` and `read: "advance"` cards, 2026-10-31 00:5x UTC
-6. town `MEEPS/SKILLS/bugcatcher-round.md` § The whole-ladder trial, § 2b–2g (2d: who earns `reproduced`, Darko 2026-11-05 on Linear CORE-29), § 3, § Payment letters @ 642559fbc
+6. town `MEEPS/SKILLS/bugcatcher-round.md` § The whole-ladder trial, § Named founder break-glass (CORE-228/b, town #5245), § 2b–2g (2d: who earns `reproduced`, Darko 2026-11-05 on Linear CORE-29), § 3, § Payment letters @ 494f32a28d
 7. office `src/read-grammar.mjs` § EXPLAIN `posts` @ release/2026-w47; live `GET /api/posts?class=bug` (`catchers`, `body`), 2026-11-15 20:4x UTC
 8. site `town/pages/meeps/index.astro`, `src/lib/bug-strip.mjs` § THE JAR ("reported by", then "named by", POS-1007) @ 19c3572e7
 9. town `STAMPS.md` § Bug posts @ 642559fbc; office `src/bugs.mjs` `BUG_LADDER`, `CONFIRMED_CAP` @ release/2026-w47
