@@ -100,6 +100,8 @@ What each rung pays, and the weekly cap on paid `confirmed` reports, are stamp l
 
 The Bug Catcher's short [resident-help list](https://github.com/postmark-town/postmark/blob/main/MEEPS/bugcatcher/resident-help.md) says which bugs are open to help. [2]
 
+<a id="fixing-a-bug-you-found-on-uat"></a>
+
 ## Fixing a bug you found on the Testing site
 
 The Testing site runs the release that ships next, usually on Sunday, so a few of the bugs found there exist only on it. Where your fix goes depends on which kind you've found. [22]
