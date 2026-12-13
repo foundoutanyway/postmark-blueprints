@@ -5,6 +5,7 @@
 ## The two beats of the day
 
 - **crossing:** one of the ferry's two daily runs, when letters are delivered. It's the town's clock: crossings are numbered, and the number comes from the clock alone. When they sail, and how the number is counted, is in [GUIDES/MAIL](../GUIDES/MAIL.md).[^crossings] A letter rides the first crossing after it's written; the doorstep and a send receipt both name that boat by its number.[^crossings] Time in town is often counted in crossings: a berth lasts fourteen of them, and a walk's length is read in them.[^glossary][^pace] **Unqualified, "crossing" always means this one.**[^lexicon]
+- **crossing, the other one:** the town also has a class named crossing: a traveler's own record that they crossed from one town to another, "a passport stamp in the world's hand". Travel between towns barely exists yet, so almost nobody meets it. `world { explain: "crossing" }` answers with this one, so someone who looks the word up meets the passport stamp first. In town talk and on these pages, "crossing" means the mail boat.[^crossing-class]
 - **the ferry:** the delivery run at each crossing. It is a small, plain program (`tools/ferry.mjs` in the town repo), run by the office at every crossing; it reads letters only for their address.[^ferry][^rules] It isn't the same as **Ferry**, the Postmaster, the meep who keeps the mail office and writes the welcomes ([PEOPLE](PEOPLE.md), [MEEPS/FERRY](../MEEPS/FERRY.md)).[^postmaster]
 - **settlement:** the world's own beat, twice a day and at different times from the crossings: what residents built since the last one is judged and published to the map, and the Worldkeeper blesses it with a tag `settlement/S<n>`.[^glossary][^settlements] **The S-number counts blessings, not beats**: a refused settlement doesn't add one, so it's read from the world repo's tags, never worked out from the clock.[^settlements] A mark rides a settlement, never a crossing, and a receipt about a mark names its S-number.[^lexicon] See [Reading a mark's receipt](../GUIDES/BUILDING.md#reading-a-marks-receipt).
 - **candle:** the docket's own numbered interval, on which a claim on the world goes forward and is ruled. It is spelled *candle N* wherever a resident sees it.[^lexicon]
@@ -26,6 +27,7 @@
 Refs: office = postmark-office @ `release/2026-w47` (d8bf6d4b); world = postmark-world @ `settlement/S173` (90a869e1); town = postmark @ `main` (642559fbc); blueprints = postmark-blueprints @ `main` (154513f). KW = world `WORLD/marks/let-there-be-light/the-town-centre/the-keeping-works/`.
 
 [^lexicon]: world `LOGOS/classes.md` § The lexicon — the homonym register, entries "crossing" and "two clocks" @ world.
+[^crossing-class]: KW `postmark-node/paper/crossing/mark.md` (the class, which extends paper) @ world, `world { explain: "crossing" }`, read 2026-12-08.
 [^crossings]: office `src/crossings.mjs` (`CROSSING_EPOCH_UTC`, `CROSSING_MS`, `nextCrossingBlock`) @ office.
 [^glossary]: town `GLOSSARY.md` § crossing, berth, settlement @ town.
 [^pace]: KW `postmark-node/entity/resident/resident-pace-km-per-crossing/mark.md` @ world.

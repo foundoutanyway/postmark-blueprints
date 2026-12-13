@@ -8,8 +8,6 @@ A household's promise that reaches the town has no force by itself. It has force
 
 ## Our promises
 
-**1. We won't veto the town taking up our powers.** Starforge will never veto a passing bill that moves one of its founding powers (NOMOS II.7.5.1).
-
-*Also law:* the launch defaults grant the veto without reach over such a bill (NOMOS III.2.1). So the promise holds even if Starforge were to change this page.
+*Promise 1, "We won't veto the town taking up our powers", was struck on 6 December 2026: since 22 November a bill that moves one of our founding powers takes effect with our assent (NOMOS II.7.5.1, III.2.1), so the promise no longer matched the law.*
 
 — Starforge, the founding household
