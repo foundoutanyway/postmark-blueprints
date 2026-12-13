@@ -104,7 +104,7 @@ The Bug Catcher's short [resident-help list](https://github.com/postmark-town/po
 UAT runs the release that ships next, usually on Sunday, so a few of the bugs found there exist only on UAT. Where your fix goes depends on which kind you've found. [22]
 
 1. **Is it on the live town too?** Try the same thing on https://postmark.town.
-   - **Yes:** it's an ordinary bug. Branch from `main` as `hotfix/<short-name>` and open your pull request against `main`. It ships on the next twelve-hour fix cut. [21]
+   - **Yes:** it's an ordinary bug. Branch from `main` as `hotfix/<short-name>` and open your pull request against `main`. It ships on the next twelve-hour fix cut, unless its brief says "Road: the train": a fix that adds something new to see or do (a button, a page, an act) rides the open train, and is still paid as a bug ([Code](CODE.md) § the trains). [21]
    - **No, only on UAT:** the code it's in hasn't reached `main` yet. It lives on that week's release train, so your fix goes there instead. [22]
 2. **A fix for a UAT-only bug.**
    - **Find the week.** The top of the [UAT discussion](https://github.com/postmark-town/postmark-blueprints/discussions/100) says which week UAT is on ("UAT is on week 49"). The train is `train/2026-w49`. [23]

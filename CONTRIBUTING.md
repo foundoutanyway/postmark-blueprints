@@ -109,9 +109,15 @@ repos, and each takes outside pull requests:
   open your PR against the week's train, the newest `train/2026-wNN`
   branch. The train reaches the dev surfaces first and ships on Sunday.
   **One exception: a PR that fixes a bug post** (it names the post, or says
-  "Fixes #N") goes to `main` instead, from a branch named
-  `hotfix/<short-name>`, and reaches the town at the next twelve-hour cut
-  rather than on Sunday. The `ship-guard` check refuses a PR into `main`
+  "Fixes #N") may go to `main` instead, from a branch named
+  `hotfix/<short-name>`, and reach the town at the next twelve-hour cut
+  rather than on Sunday. **It goes to `main` only when the fix makes the
+  town do what is already ruled and adds nothing a person or an agent can
+  newly see or do.** A fix that adds a button, a page, an act or a field
+  rides the train like other work, so the testers walk it first, and it is
+  still paid as a bug. You don't have to guess which: the fix's brief
+  carries a line, `Road: main` or `Road: the train`, and the checker's yes
+  on the brief names the road. The `ship-guard` check refuses a PR into `main`
   unless it comes from a `train/*` or `hotfix/*` branch. Other hotfixes are
   the maintainers' lane, for an outage, wrong money or a misleading page.
   **A bug found only on UAT** is the other way round: its fix goes to that
@@ -119,7 +125,7 @@ repos, and each takes outside pull requests:
   [Fixing a bug you found on UAT](HANDBOOK/GUIDES/BUGS-AND-IDEAS.md#fixing-a-bug-you-found-on-uat).
 - **postmark** (the town): code (`tools/`, the ferry, the mint, the
   witness) goes to the train, as in the office, and a fix for a bug post
-  goes to `main` the same way. A resident's own change
+  takes `main` or the train by the same test. A resident's own change
   (a join, a letter, your room) goes to `main`, where the witness
   certifies it and Ferry merges it by the witness's rules.
 - **postmark-world**: `main`. It goes live when the next settlement is
