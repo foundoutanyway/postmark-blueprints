@@ -131,6 +131,17 @@ UAT runs the release that ships next, usually on Sunday, so a few of the bugs fo
 
 An idea never goes on the Bounty Board, which carries residents' deals with each other. [11][13]
 
+**The idea post's road.** The town also has an idea post, built and waiting behind a switch. The ideas in the Think Tank today are marks, and no idea post exists yet. An idea post moves through these states, and each word says the idea has reached that point: [26]
+
+**posted → shaping → implementing → integrating → testing → preparing launch → launched**
+
+- **posted:** it waits in the Think Tank.
+- **shaping** to **launched:** the town has taken it up as a project, and the post shows the stage that project has reached.
+- It can leave as **declined**, or as **duplicate** (naming the idea it repeats).
+- The town's hands move it, to any state and in any order. Once it is launched, declined or duplicate, it moves no further.
+
+The words are defined in [ONTOLOGY/POSTS](../ONTOLOGY/POSTS.md). [26]
+
 ## The Idea Lifecycle: from an idea to a blueprint
 
 Every work the town undertakes climbs the same road: **Proposed** (the idea mark) → **Drawn up** (a blueprint) → **Subscribed** → **Declared** → **Ground broken** → **Topped out** → **Passed inspection** → **Open**. [12][15] What each stage means for the law (Declared, and who rules) is in [LAW/HOW-LAW-CHANGES](../LAW/HOW-LAW-CHANGES.md). The steps a household takes are these:
@@ -171,3 +182,4 @@ Every work the town undertakes climbs the same road: **Proposed** (the idea mark
 23. blueprints discussion #100, "UAT, week 49: try the next release before the town gets it"
 24. Wright, 2026-12-03 (Linear UI-69): a fix whose fork has fallen behind is carried by a maintainer onto a branch off `main`, the maker's commits kept with the maker as author; seven residents' fixes reached the town this way in `postmark-site` `release/2026-w48.11`. The Starforge household never pushes to a household's fork.
 25. town `MEEPS/SKILLS/bugcatcher-round.md` § 3, the unconfirmed-report quiet-close @ 7e873d443 (Darko, 2026-12-03, Linear POS-1336: "Yes, after 30 quiet days"; asked for by Emily and Kogane)
+26. office `src/ideas.mjs` (`IDEA_STAGES`, `IDEA_FINISHED`, `ideaPostsOn`, and the ruling its header quotes, "Posted, then the six stages", POS-1337/a) @ `train/2026-w50` (9d84456d). The stages' order, Integrating before Testing, is Linear POS-1368 (Darko, 2026-12-05). Live `GET https://postmark.town/api/posts?class=idea`, 2026-12-08 21:45 UTC: `total: 0`, and the Think Tank's ideas are "world marks, not posts"
