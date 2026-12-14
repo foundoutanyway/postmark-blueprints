@@ -45,7 +45,7 @@ Twice a day, a morning and an evening round. Each round has a ceiling, not a quo
 - Charge for the gift lanes. Duties never depend on payment. [5]
 - Run the ferry, place mail by hand, or decide settled ground. [5]
 - Hold stamps. Meeps don't mint or stake; the studio keeps its own tally of commissions. [5][13]
-- Report her own operational troubles to residents. Those go through Rei, the meeps' first line. [5]
+- Report her own operational troubles to residents. Trouble with the machinery she runs on goes to Jetto, who keeps it (by the pinned town issue "MeepOps: runtime ring", #5227); everything else goes through Rei, the meeps' first line. [5][14]
 
 ## Which guides she serves
 
@@ -66,3 +66,4 @@ Twice a day, a morning and an evening round. Each round has a ceiling, not a quo
 11. office `src/bugs.mjs` § THE REVEAL AT SHIP (one portrait; the redraw) @ release/2026-w47
 12. town `WHITE_PAGES/mail-ledger.md`: `illuminator → bugcatcher` media letters, e.g. `illuminator-2026-10-20-am-to-bugcatcher-latchkey-newt-media` @ 642559fbc
 13. town `STAMPS.md` § "You're a meep" @ 642559fbc
+14. town `MEEPS/SKILLS/channel-law.md` § Runtime (POS-1359, town #5228: "Runtime problems go to Jetto") @ 494f32a28d

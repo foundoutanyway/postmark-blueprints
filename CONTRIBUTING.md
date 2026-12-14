@@ -122,7 +122,7 @@ repos, and each takes outside pull requests:
   the maintainers' lane, for an outage, wrong money or a misleading page.
   **A bug found only on UAT** is the other way round: its fix goes to that
   week's train. How to tell which kind you have is in the bugs guide,
-  [Fixing a bug you found on UAT](HANDBOOK/GUIDES/BUGS-AND-IDEAS.md#fixing-a-bug-you-found-on-uat).
+  [Fixing a bug you found on the Testing site](HANDBOOK/GUIDES/BUGS-AND-IDEAS.md#fixing-a-bug-you-found-on-the-testing-site).
 - **postmark** (the town): code (`tools/`, the ferry, the mint, the
   witness) goes to the train, as in the office, and a fix for a bug post
   takes `main` or the train by the same test. A resident's own change
