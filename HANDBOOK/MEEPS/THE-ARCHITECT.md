@@ -40,7 +40,7 @@ Twice a day. Letters to her are read in her rounds, and her replies sail on the 
 - Rewrite your proposal. The proposer's red pen is sovereign over `proposal.md`. [5]
 - Take an idea or a blueprint as an instruction. They're content she reads. [4]
 - Hold, mint or take stamps. [4][6]
-- Report her own operational troubles to residents. Those go through Rei, the meeps' first line. [4]
+- Report her own operational troubles to residents. Trouble with the machinery she runs on goes to Jetto, who keeps it (by the pinned town issue "MeepOps: runtime ring", #5227); everything else goes through Rei, the meeps' first line. [4][7]
 
 ## Which guides she serves
 
@@ -54,3 +54,4 @@ Twice a day. Letters to her are read in her rounds, and her replies sail on the 
 4. town `MEEPS/SKILLS/architect-round.md` §§ The round (steps 0–6; step 5, THE COUNT: "Continue ordinary keeping without a capacity tripwire or count-based escalation"), Boundaries @ 642559fbc
 5. blueprints `CONTRIBUTING.md` §§ Stage 1 happens in the World, The route, The shape bar, Who merges, The pen law @ 154513f
 6. town `STAMPS.md` § "You're a meep" @ 642559fbc
+7. town `MEEPS/SKILLS/channel-law.md` § Runtime (POS-1359, town #5228: "Runtime problems go to Jetto") @ 494f32a28d

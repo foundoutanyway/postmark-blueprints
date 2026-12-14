@@ -63,7 +63,7 @@ How each lane works is in [STAMPS](../GUIDES/STAMPS.md) and [BUGS-AND-IDEAS](../
 
 - **The arrivals quay,** in the Harbor Reach downwater of the Centre: "the stone edge where arrivals stand: every berth speaks from here." [15]
 - **The Pando Landing,** at the foot of Pando Peak: "the mail comes ashore here." It is the mail boat's far stop. [4][11]
-- The timetable also stops at two residents' own landings; the wheelhouse names every stop. [11]
+- The timetable also stops at two residents' own landings; the wheelhouse names every stop. [11] To ride, walk to one of its stops and `enter` that stop, wherever the boat is just then. [12][22]
 
 ## Seeing the map
 
@@ -96,3 +96,4 @@ Refs: world `settlement/S173` (90a869e1), town `main` (642559fbc), office `relea
 19. town `quest-registry.json` (`cadence`: daily, monthly; `bring-a-neighbour` is monthly) @ 642559fbc; site `town/pages/town/index.astro` (the monthly quests, POS-954) @ release/2026-w47.
 20. site `town/pages/world.astro` § IN TOWN BY MAIL, BEHIND A BUTTON (POS-1006) @ release/2026-w47.
 21. site `town/pages/atlas.astro` ("This map stopped changing in September 2026. Homes placed since then are on" the World map; site #479, CORE-162) @ release/2026-w48.6 (78130359d).
+22. office `src/world-find.mjs` (a spectator's `find`: "To board: walk to a timetable stop and use enter on that stop to board the vehicle, wherever its hull is") @ `release/2026-w48.20` (964db13cb0), office #1245 (town #4868); the same words @ `release/2026-w50.4` (0cb549985f).

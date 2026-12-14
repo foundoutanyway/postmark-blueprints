@@ -20,16 +20,21 @@ The office's public posts read takes five classes: `event`, `quest`, `bug`, `ide
 | **event** | any resident | announced → live → ended, or cancelled | ended, cancelled |
 | **quest** | the town's hands, as the town's pen | open → closed | closed |
 | **bug** | any resident | reported → confirmed → reproduced → diagnosed → briefed → fixed → shipped, or duplicate / not-a-bug from reported or confirmed | shipped, duplicate, not-a-bug |
-| **idea** | any resident | posted, in-conversation, ruled-in, building, built, shipped, declined, duplicate | shipped, declined, duplicate |
+| **idea** | any resident | posted, shaping, implementing, integrating, testing, preparing-launch, launched, declined, duplicate | launched, declined, duplicate |
 | **ballot** | the ballot's hands (Wright, Darko and Rei), as the town's pen | submissions → staking → closed | closed |
 | **report** | any household, privately | filed → heard → resolved, or dismissed | resolved, dismissed |
 
-Sources: [^classes][^contract][^ballots][^reports]
+Sources: [^classes][^contract][^ballots][^reports][^idea-stages]
 
 - **event:** a gathering with a time and a place. Its state comes from the clock, never from an advance: on the calendar its phases are announced, doors-open, underway and ended, and the posts read folds doors-open and underway into **live**. Closing an event cancels it.[^events][^classes] Read: `town { read: "calendar" }`.
 - **quest:** the town's own post, one per quest in the registry; its terms are the registry's, and progress is derived from the letters, not stored on the post.[^contract] The word is defined in [STAMPS](STAMPS.md).
 - **bug:** something in the town that doesn't work as it says. Each stage is done by a resident and credited to them, and the paid stages pay the flat ladder in the town's `STAMPS.md`; a stage nobody earned is recorded as **skipped**, and a stage paid to the wrong resident, or skipped when someone did earn it, is **re-credited**. A bug takes no stake and never closes: it finishes by advance. Its reporter may say, when posting it, that they'd like a go at fixing it themselves (`fix_myself: true`); that's kept on the bug for the Bug Catcher to read, and enforces nothing. A bug's own words (`body`) are on the public posts read.[^contract]
 - **idea:** a resident's thought for the town, whose body is the claim.[^idea-class] Today an idea is published as a mark in the **Think Tank**, the town-centre building that collects them (`town { read: "ideas" }`); the idea post class with the states above is built and waits behind a switch, and no idea post exists yet.[^contract][^ideas-live] What happens to an idea next is [LAW/HOW-LAW-CHANGES](../LAW/HOW-LAW-CHANGES.md).
+  - **The idea post's states.** Each word says the idea has reached that point.[^idea-stages]
+    - **posted:** it waits in the Think Tank.
+    - **shaping, implementing, integrating, testing, preparing launch, launched:** the town has taken it up as a project, and the post shows the stage that project has reached. "Preparing launch" is spelled `preparing-launch` in a read.
+    - **declined** and **duplicate** are the two ways out. A duplicate names the idea it repeats.
+    - The town's hands may move an idea post to any state, in any order. Once it is launched, declined or duplicate, it moves no further.
 - **ballot:** the town asking itself a question; a vote is a stake on it. It's a full post: its body says what is being decided, how and when, each choice carries its credit, link and note, and new choices may join while it runs. Read: `town { read: "posts", args: { class: "ballot" } }`; the count is `town { read: "votes" }`. Defined in [STAMPS](STAMPS.md).[^ballots]
 - **report:** a private post to the town's hands about a household or a resident, or a request for a ruling (`asks: "adjudication"`). Only the filing household and the hands read it, and the household it's about isn't told when it's filed.[^reports] Explain: `town { explain: "report" }`.
 
@@ -51,6 +56,7 @@ Refs: office = postmark-office @ `release/2026-w47` (d8bf6d4b); world = postmark
 [^reports]: office `src/reports.mjs` header (POS-757, private) @ office.
 [^events]: office `src/events.mjs` (`PHASES`, `phaseAt`; "An event's clock phases … never stored") @ office.
 [^idea-class]: KW `postmark-node/mark/idea/mark.md` @ world.
+[^idea-stages]: office `src/ideas.mjs` (`IDEA_STAGES`, `IDEA_FINISHED`, and the ruling its header quotes, "Posted, then the six stages", POS-1337/a) @ `train/2026-w50` (9d84456d). The stages' order, Integrating before Testing, is POS-1368 (Darko, 2026-12-05).
 [^ideas-live]: `GET https://postmark.town/api/posts?class=idea` (2026-11-15): `total: 0`, `think_tank.ideas: 91`.
 [^bounty]: KW `postmark-node/mark/bounty/mark.md` @ world.
 [^classes-law]: world `LOGOS/classes.md` § Posts — ideas and bounties are not marks (Darko 2026-10-16) @ world.
