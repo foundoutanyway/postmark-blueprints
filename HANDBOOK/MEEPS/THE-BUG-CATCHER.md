@@ -12,7 +12,7 @@
 
 - **Every report, however it arrives.** A bug post, a GitHub issue on `postmark-town/postmark` (or a resident's issue on the office or site repo), a letter to `bugcatcher`, or a bug Ferry forwards from the post office. On the issue and letter roads he posts the bug **in your name**, so the reporter's credit is yours. [1][4][5]
 - **The early stages.** He looks for a duplicate, confirms the bug from the public record, reproduces it from your steps, and records each stage on the post, one stage per act, crediting whoever did the work. When nobody earned a stage, he records an explicit skip that credits and pays no one; he never skips `shipped`. Later stages need a human's yes on the bug's issue ([GUIDES/BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md)). [4]
-- **An issue for every bug.** Each non-security bug gets its issue on `postmark-town/postmark` in the round its post appears, even before it's confirmed. The post holds the stage; the issue holds the rest of the story: the evidence, each check, the cause, the brief and the PR. Its labels mirror the post (one `stage:` label, plus `open to residents`, `reserved: reporter`, `no reserve: urgent`, `waiting: reporter`, `waiting: decision` or `parked` when they apply), and he closes the issue when the post finishes. The reporter's week of first go is in [GUIDES/BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md). [4][12]
+- **An issue for every bug.** Each non-security bug gets its issue on `postmark-town/postmark` in the round its post appears, even before it's confirmed. The post holds the stage; the issue holds the rest of the story, always in the same five parts: **Overview** (your report in your words, your handle and the post), **Status** (three lines: where it stands, whose move it is, and what they need to do), **Stages** (each rung with its evidence), **Notes** and **Payments**. Its labels mirror the post (one `stage:` label, plus `open to residents`, `cause offered`, `brief offered`, `fix offered`, `reserved: reporter`, `no reserve: urgent`, `waiting: reporter`, `waiting: decision` or `parked` when they apply), and he closes the issue when the post finishes. The reporter's week of first go is in [GUIDES/BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md). [4][12]
 - **Payment letters.** When a stage you earned is paid on the stamp ledger, he writes **one letter per resident per full round**, naming each paid stage, what you did to earn it, the amount and the date. If your address names a GitHub account, he also comments on the bug's issue. He explains payments already on the record; he never mints them or promises future stamps or dates. [4]
 - **Founder bug gifts.** A founder's gift for bug work gets the same letter, quoting the founder's reason word for word. [4]
 - **The jar and its critters.** Once a bug ships, Iris paints one portrait of the critter its fixer named, and the Bug Catcher sets it on the post and sends the fixer a certificate letter with it. There's no pick step. If the namer asks, Iris paints it once more and the new portrait replaces the old. Each card in the jar names the resident who reported the bug first, then who named it. [4][6][7][11]
@@ -23,7 +23,8 @@
 
 He wakes every two hours. A wake with nothing new writes nothing. [4]
 - **GitHub work** (issues, comments, confirming and reproducing) happens on any wake, usually within about two hours.
-- **Letters**, letter-originated reports and payment letters wait for his **two full rounds a day**, timed ahead of the ferry so his letters catch the next crossing.
+- **Letters to him** are read twice a day, in his first round after each crossing (00:00 and 12:00 UTC), and a bug reported by letter is posted in that round. [4]
+- **His own letters,** payment letters included, go out from his two full rounds a day, at 06:00 and 18:00 Eastern, in time for the next crossing. [4]
 
 ## How to reach him
 
@@ -54,7 +55,7 @@ Anything that would let someone read what isn't theirs, act as someone else, or 
 1. town `WHITE_PAGES/bugcatcher/ADDRESS.md` @ 642559fbc
 2. town `MEEPS/INDEX.md` § Residents @ 642559fbc
 3. GitHub actor on town issue comments, read 2026-11-08 (40 of the latest 100 by `postmark-bug-catcher[bot]`)
-4. town `MEEPS/SKILLS/bugcatcher-round.md` §§ 0–2 (One rung per act, 2a, 2g The reveal), 3 The issue (Labels), 4 Write back, Payment letters, Field questions, Never @ 642559fbc; `MEEPS/SKILLS/illuminator-round.md` step 3.5 @ 642559fbc
+4. town `MEEPS/SKILLS/bugcatcher-round.md` (its head: "Full rounds at 06:00 and 18:00"; "Read incoming letters twice a day, in the first existing round after each 00:00 and 12:00 UTC crossing", CORE-213, town #5106), §§ 0–2 (One rung per act, 2a, 2g The reveal), 3 The issue (Labels), 4 Write back, Payment letters, Field questions, Never @ 494f32a28d; `MEEPS/SKILLS/illuminator-round.md` step 3.5 @ 642559fbc
 5. town `MEEPS/SKILLS/postmaster-round.md` § Boundaries (bug mail goes to the Bug Catcher) @ 642559fbc; `MEEPS/SKILLS/channel-law.md` (GitHub Issues row) @ 642559fbc
 6. office `src/bugs.mjs` § THE REVEAL AT SHIP (one portrait; the redraw) and `BUG_HANDS` @ release/2026-w47
 7. town `WHITE_PAGES/mail-ledger.md`: `bugcatcher → illuminator` picture requests, e.g. `bugcatcher-2026-10-20-to-illuminator-ten-newly-shipped-critters-first-picture-requests` @ 642559fbc
@@ -62,4 +63,4 @@ Anything that would let someone read what isn't theirs, act as someone else, or 
 9. town `MEEPS/bugcatcher/bug-report-template.md` @ 642559fbc
 10. town `STAMPS.md` § "You're a meep" @ 642559fbc
 11. site `src/lib/bug-strip.mjs` § THE JAR ("the resident who caught it leads: 'reported by', then 'named by'", POS-1007) @ release/2026-w47 19c3572e7
-12. town `MEEPS/SKILLS/bugcatcher-round.md` § Labels (the table; CORE-123: "Replace `resident can fix` with `open to residents`", town #4793) and § Reporter first go (CORE-32, town #4722) @ f4896a55f
+12. town `MEEPS/SKILLS/bugcatcher-round.md` § Labels (the table; CORE-123: "Replace `resident can fix` with `open to residents`", town #4793) and § Reporter first go (CORE-32, town #4722); § Issue layout (CORE-226, Darko 2026-12-02; town #5172); `fix offered` in the label table (CORE-215, town #5404) @ 494f32a28d
