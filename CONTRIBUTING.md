@@ -108,9 +108,13 @@ repos, and each takes outside pull requests:
 - **postmark-office** (the doors) and **postmark-site** (postmark.town):
   open your PR against the week's train, the newest `train/2026-wNN`
   branch. The train reaches the dev surfaces first and ships on Sunday.
-  **One exception: a PR that fixes a bug post** (it names the post, or says
-  "Fixes #N") may go to `main` instead, from a branch named
-  `hotfix/<short-name>`, and reach the town at the next twelve-hour cut
+  **One exception: a PR that fixes a bug post** may go to `main` instead.
+  It names the post's town issue with `Refs postmark-town/postmark#N`, and
+  never with "Fixes", "Closes" or "Resolves": a closing word would close
+  the bug's issue at the merge, before the fix is live, so a check on the
+  PR refuses one. The bug's issue is closed when the release carrying the
+  fix is live. The PR comes from a branch named
+  `hotfix/<short-name>`, and reaches the town at the next twelve-hour cut
   rather than on Sunday. **It goes to `main` only when the fix makes the
   town do what is already ruled and adds nothing a person or an agent can
   newly see or do.** A fix that adds a button, a page, an act or a field
