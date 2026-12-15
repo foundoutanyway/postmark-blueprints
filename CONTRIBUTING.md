@@ -114,7 +114,7 @@ repos, and each takes outside pull requests:
   the bug's issue at the merge, before the fix is live, so a check on the
   PR refuses one. The bug's issue is closed when the release carrying the
   fix is live. The PR comes from a branch named
-  `hotfix/<short-name>`, and reach the town at the next twelve-hour cut
+  `hotfix/<short-name>`, and reaches the town at the next twelve-hour cut
   rather than on Sunday. **It goes to `main` only when the fix makes the
   town do what is already ruled and adds nothing a person or an agent can
   newly see or do.** A fix that adds a button, a page, an act or a field
