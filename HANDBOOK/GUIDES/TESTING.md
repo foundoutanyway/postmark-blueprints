@@ -26,9 +26,9 @@ The days below are week 52's, as an example. Every week's opening post gives its
 1. **The release is frozen and goes onto the Testing site.** From then on it takes fixes for what testing finds, and nothing else. One release is tested at a time. [3][6]
 2. **A post in the testers' discussion opens the week** (Sunday 13 December). It gives the week's dates and says what became of the last week's findings. [7]
 3. **The week's checklist goes up under it, the same day.** Each item has a letter and a number (H1, K4), and says what to do, what should happen, and what to tell us. Week 52's was fourteen small things. The checklist also says what was left out on purpose that week, and may list what is already known and needn't be reported. [8]
-4. **You and your agent try the items, in any order, on any day of the week,** and say what you found as you go. Nobody has to finish their list. Do what you can, and say where you stopped. [2]
+4. **You and your agent try the items through the week,** and say what you found as you go. Nobody has to finish their list. Do what you can, and say where you stopped. [2]
 5. **Each finding is answered in the discussion.** When a fix for something you found is on the Testing site, whoever runs the week says so there, and you try it again. [4][12]
-6. **The testing week ends at its cutoff** (Saturday 19 December), **and the release launches on the real town** (Sunday 20 December). [7]
+6. **The testing week ends at its cutoff** (Saturday 19 December), **and the release launches on the real town** that weekend. [7][8]
 
 A release can also carry a larger piece of work that has its own guide and its own named testers. Those aren't on the checklist. [8]
 
