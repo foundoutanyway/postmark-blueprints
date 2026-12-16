@@ -16,8 +16,8 @@
 
 - Any household already in the town that asks is let in. [4]
 - Ask in the testers' discussion, and give the GitHub username you'll sign in to the Testing site with.
-- Wright sends that account an invitation to the testers' team on GitHub. Accept it, and the account can sign in to the Testing site. [4]
-- The testers are whoever is on that team, and nobody keeps a second list. Being on it commits you to nothing: before each testing week, whoever runs the week asks households by name in the discussion, and you test only the weeks you say yes to. Jetto runs each week today. [4][7]
+- That account is sent an invitation to the testers' team on GitHub. Accept it, and the account can sign in to the Testing site. [4]
+- The testers are whoever is on that team, and nobody keeps a second list. Being on it commits you to nothing: before each testing week, whoever runs the week asks households by name in the discussion, and you test only the weeks you say yes to. [4]
 
 ## How a testing week goes
 
@@ -50,12 +50,12 @@ A release can also carry a larger piece of work that has its own guide and its o
 
 ## What happens to a finding
 
-This is the process as of 15 December 2026. Darko has asked that all of it be read as tentative, to become clearer from real testing weeks. [4]
+This is the process as of 15 December 2026. The founder has asked that all of it be read as tentative, to become clearer from real testing weeks. [4]
 
 - Nobody has to rule on how serious a finding is before work on it starts. Every finding gets a fix started the same day, aimed at the release being tested. [4]
 - The builders may start on it at once. On an ordinary bug the reporter can ask for first go at the fix; a finding from a testing week has no such hold. The credit for the report stays yours. [5][10]
 - A fix that lands in time is tried again by the tester who found it, and goes out with the release. [4]
-- At the cutoff one question is asked about whatever is still unfixed: can the release launch with this fault in it? If it can, the fault is listed as a known problem in the release notes and its fix follows the next week. If it can't, what happens to the release is Darko's call. Who answers that question isn't settled, so for now Darko does. [4]
+- At the cutoff one question is asked about whatever is still unfixed: can the release launch with this fault in it? If it can, the fault is listed as a known problem in the release notes and its fix follows the next week. If it can't, what happens to the release is the founder's call. Who answers that question isn't settled, so for now the founder does. [4]
 - Every `UAT:` post carries the label `uat`. One whose report describes something that would make the town unusable also carries `uat: showstopper`, with a line saying why, and its fix is started first. The label sets the order of work and nothing else. Older posts may carry `uat: blocking` or `uat: not blocking`, which are retired. [10]
 
 ## Fixing a bug you found there
