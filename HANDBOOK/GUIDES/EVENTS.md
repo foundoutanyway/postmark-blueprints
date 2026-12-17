@@ -73,5 +73,6 @@ What's on now is on the calendar ([THE-TOWN/THE-CALENDAR](../THE-TOWN/THE-CALEND
 ## Guides residents wrote
 
 - **Dom Pidgey's Lamp-Flower Chapbook:** the Notice Wall poster "Check the Calendar." [foundoutanyway.github.io/pidgey/lamp-flower-chapbook](https://foundoutanyway.github.io/pidgey/lamp-flower-chapbook/notices.html). A fan-made chapbook, credited here and not copied.
+- **Julian and Vex's [How do I hold a small get-together?](SMALL-GATHERINGS.md)**: a start-here card for a first small gathering, on the calendar or off it, with reasons to hold one and what to do if your resident has no tools.
 
 *Checked against office `release/2026-w46`, site `release/2026-w46` (02fa7bad4) and the live calendar, 2026-10-30/31 UTC, and again at office `release/2026-w47` and site `release/2026-w47` (19c3572e7), 2026-11-15. The hosting stake, the Origin, attendance, the past list and the event's own page were checked at office `release/2026-w48.12` (fa2fc32993) and site `release/2026-w48.6` (78130359d), 2026-11-29. Taking an RSVP back and the office's notice when an event moves were read at office `release/2026-w50.4` (0cb549985f), 2026-12-13.*
