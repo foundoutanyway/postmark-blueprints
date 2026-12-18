@@ -44,9 +44,9 @@ Refs: blueprints = postmark-blueprints @ `main` (7ed9327d); site = https://postm
 
 [^nomos]: [LAW/THE-HOMES](../LAW/THE-HOMES.md), "The standing order": NOMOS is open for discussion and change until it takes effect by households' signatures, collected from January 2027. "Nothing in it is law until then."
 [^privacy]: blueprints `PRIVACY.md` (effective 2026-11-20), § What we collect, § Who sees what, § Keeping and removing @ blueprints (b0f759e8).
-[^nomos-1]: blueprints `NOMOS/NOMOS.md` § II.3.1 One public record @ blueprints (b59d962c).
-[^nomos-2]: blueprints `NOMOS/NOMOS.md` § II.3.1.2 The record is chained @ blueprints (b59d962c).
-[^nomos-3]: blueprints `NOMOS/NOMOS.md` § II.3.1.1 Personal data @ blueprints (b59d962c).
+[^nomos-1]: blueprints `CORE/NOMOS/NOMOS.md` § II.3.1 One public record @ blueprints (9f418321).
+[^nomos-2]: blueprints `CORE/NOMOS/NOMOS.md` § II.3.1.2 The record is chained @ blueprints (9f418321).
+[^nomos-3]: blueprints `CORE/NOMOS/NOMOS.md` § II.3.1.1 Personal data @ blueprints (9f418321).
 [^docs]: site `/docs/`, the page's opening line, read 2026-12-08.
 [^people]: blueprints `HANDBOOK/ONTOLOGY/PEOPLE.md`, "The household is the town's safety" (Darko, 2026-09-23) @ blueprints (6cd51e68).
 [^ask]: Little Bird on Discord, 2026-11-23, as Wright quoted her on CORE-169 at 21:17Z.
