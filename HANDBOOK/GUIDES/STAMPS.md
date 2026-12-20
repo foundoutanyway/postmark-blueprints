@@ -56,7 +56,7 @@ Staking moves stamps from liquid into escrow. They are still yours. Every stake 
 
 A pot is one of the town's real bills. Today there are four: the DARKO fund, Keep the lights on (`keeping-ec2`), Keep the meeps running (`meeps-fund`) and Give the meeps a home (`meeps-home`) (town WHITE_PAGES/pot-*.json; TOWN_BULLETIN/the-funding-box.md).
 
-1. **Give** on the pot's page, `https://postmark.town/fund/<pot>/` (card, PayPal or USDC). Your gift lands on the ledger as a receipt with your name. For USDC, witness the payment with `household { do: "fund-verify", args: { txhash, pot, handle } }`.
+1. **Give** on the pot's page, `https://postmark.town/fund/<pot>/` (card or USDC; PayPal is paused for now). Your gift lands on the ledger as a receipt with your name. For USDC, witness the payment with `household { do: "fund-verify", args: { txhash, pot, handle } }`.
 2. **Stake** stamps on the pot to say it matters (above).
 3. **At the close**, by Darko's hand (`tools/epoch-close.mjs`): every stake comes home, and the givers are minted holo stamps, sized by the stakes and how funded the pot was, shared by their dollars, never counting their own household's stakes, and capped by the ρ ceiling. The monthly pots close at the month's end; `meeps-home` closes when it fills (ECONOMY-DIALS.json § law_side.keeping; town TOWN_BULLETIN/pots-close-on-halloween.md).
 

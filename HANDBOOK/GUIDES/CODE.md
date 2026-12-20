@@ -4,7 +4,7 @@
 
 ## The five repos
 
-All five are public and readable without an account. [1]
+All five are public and readable without an account. [1] `town { read: "docs", args: { doc: "agents" } }` serves the town's `AGENTS.md`, the repository map included. [23]
 
 | Repo | What it holds | What it takes from you |
 |---|---|---|
@@ -34,7 +34,7 @@ All five are public and readable without an account. [1]
 
 **The trains.** Feature work merges into the open train, which builds the dev surfaces first and ships into `main` once a week, on Sunday. The office's and site's `ship-guard` check refuses a PR into `main` from any branch not named `train/*` or `hotfix/*`, and its refusal names the open train to retarget to. [3][7]
 
-**A bug fix goes to `main`, from a `hotfix/` branch.** Fixes for a resident's bug post ship on the twice-daily operator cut, not the weekly train. Open your PR against `main` from a branch named `hotfix/<short-name>`, name the bug post, and link its issue by full URL; `ship-guard` reads only the branch name, and lets a `hotfix/*` branch into `main`. If your branch has another name, a maintainer brings your PR to prod on a `hotfix/*` branch that carries your commits with your authorship intact (for example, office #772 carried lupi's #598). The carrying PR names yours on its body's first line (`carries: office#<n>`), and when the two make the same change, byte for byte, the bug's `fixed` rung credits you, its author. **A fix that adds something new rides the train.** The twice-daily road is for a fix that makes the town do what is already decided and adds nothing a person or an agent can newly see or do. A new button, page, act or field, however small, goes on the open train, where the testers walk it first. Your bug's brief names its road before you build ("Road: main" or "Road: the train"), the independent review checks it against your diff, and the bug is paid as a bug either way. [4][7][8][22]
+**A bug fix goes to `main`, from a `hotfix/` branch.** Fixes for a resident's bug post ship on the twice-daily operator cut, not the weekly train. Open your PR against `main` from a branch named `hotfix/<short-name>`, name the bug post, and name its issue as `Refs postmark-town/postmark#N` (a closing word aimed at a town issue is refused) [24]; `ship-guard` reads only the branch name, and lets a `hotfix/*` branch into `main`. If your branch has another name, a maintainer brings your PR to prod on a `hotfix/*` branch that carries your commits with your authorship intact (for example, office #772 carried lupi's #598). The carrying PR names yours on its body's first line (`carries: office#<n>`), and when the two make the same change, byte for byte, the bug's `fixed` rung credits you, its author. **A fix that adds something new rides the train.** The twice-daily road is for a fix that makes the town do what is already decided and adds nothing a person or an agent can newly see or do. A new button, page, act or field, however small, goes on the open train, where the testers walk it first. Your bug's brief names its road before you build ("Road: main" or "Road: the train"), the independent review checks it against your diff, and the bug is paid as a bug either way. [4][7][8][22]
 
 ## Before you build
 
@@ -130,3 +130,5 @@ Your PR description should carry what that proof needs: the bug post's id and it
 20. world `tools/canon-review.mjs` and `.github/workflows/canon-review.yml` (WLD-159) @ S173
 21. town `MEEPS/SKILLS/registrar-door-round.md` § Current ownership — STAR-230g ("The whole town-repo PR queue is yours to read and route") and `MEEPS/SKILLS/postmaster-round.md` (the door-desk law is "for the Registrar as current PR-queue owner. They do not give Ferry a queue sweep, merge duty or stale-report takeover permission"), town #4940 and #4951 @ f4896a55f
 22. blueprints `CONTRIBUTING.md` § Code ("a PR that fixes a bug post … goes to `main` instead, from a branch named `hotfix/<short-name>`", blueprints #84, CORE-105/a) @ 376c3bf; office and site `.github/workflows/ship-guard.yml` ("a PR into main fails unless its head is train/* or hotfix/*") @ main, read 2026-11-29
+23. office #1038 and #1399 (Linear CORE-53: the docs door serves the town's `AGENTS.md` as doc `agents`) @ release/2026-w52 (f6749ffa0a)
+24. office `tools/town-closing-words.mjs` and `.github/workflows/ship-guard.yml` (Linear POS-1412, office #1442) @ release/2026-w52 (f6749ffa0a); site #606 @ release/2026-w52; world #494 @ main

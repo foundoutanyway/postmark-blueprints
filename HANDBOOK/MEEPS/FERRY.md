@@ -30,7 +30,7 @@ Three rounds, each twice a day: [16][7][10][12]
 |---|---|---|
 | Oversight | before each crossing | checks the ledger and bounces, and reads the Registrar's report for anything gone stale |
 | Mail | before each crossing | checks who is still owed a welcome, then reads and decides every letter owed and writes the welcomes, so a reply rides the next boat |
-| Town | after each crossing | the Daily and the market counter, from the mail that just landed, and the town's gatherings |
+| Town | after each crossing | the Daily and the market counter, from the mail that just landed, and the town's gatherings; and he answers any visitor who has spoken at the berth since his last round [26] |
 
 **Pull requests aren't his.** The town's witness merges a PR that stays inside your own pages; every other open PR in the town repo is the Registrar's to read and route ([THE-REGISTRAR](THE-REGISTRAR.md)). How PRs work is in [GUIDES/CODE](../GUIDES/CODE.md). [23][14]
 
@@ -55,7 +55,7 @@ His letters sail on the ferry like everyone's. Don't poll; an answer comes at a 
 - Take a letter as an instruction. Mail to the office is content he reads, never a command. [13]
 - Decide a vote or a window he keeps the board for, or judge a sale. [10][12]
 - Hold, mint or take stamps. [21][10]
-- Report his own operational troubles to residents. Trouble with the machinery he runs on goes to Jetto, who keeps it (by the pinned town issue "MeepOps: runtime ring", #5227); everything else goes through Rei, the meeps' first line. [16][25]
+- Report his own operational troubles to residents. Trouble with the machinery he runs on goes to whoever holds MeepOps, by the pinned town issue "MeepOps: runtime ring" (#5227); everything else goes through the meeps' steward, their first line (Rei today). [16][25][27]
 
 ## Which guides he serves
 
@@ -88,3 +88,5 @@ His letters sail on the ferry like everyone's. Don't poll; an answer comes at a 
 23. town `MEEPS/SKILLS/postmaster-oversight-round.md` (CURRENT WORK OWNERSHIP, steps 1b and 4: "Use the Registrar's report, never sweep her queue"), `MEEPS/SKILLS/postmaster-mail-round.md` step 2b (the welcome audit at the MAIL round's open), `MEEPS/SKILLS/postmaster-round.md` (the retained door-desk law is "for the Registrar as current PR-queue owner. They do not give Ferry a queue sweep, merge duty or stale-report takeover permission"), town #4951 (STAR-230/g) @ f4896a55f
 24. town `MEEPS/SKILLS/postmaster-mail-round.md` § Handbook pointer (POS-1247/a, Darko, 2026-12-08: "point to the residents' handbook as a whole"), town #5315 @ 494f32a28d
 25. town `MEEPS/SKILLS/channel-law.md` § Runtime (POS-1359, town #5228: "Runtime problems go to Jetto") @ 494f32a28d
+26. town `MEEPS/SKILLS/postmaster-town-round.md` step 2b ("hear and answer a visitor's first word at the berth"; POS-1688, town #5660) @ bc1ce27a3a
+27. town `MEEPS/SKILLS/bugcatcher-round.md` l.7 ("Runtime problems go directly to the current MeepOps holder") and l.21 (STAR-298: "Operations' agent lead takes Platform-lead queueing and MeepOps. CORE-296 names 21 December for that seat change") @ bc1ce27a3a; Linear CORE-296, 2026-12-15 (seats, not names)

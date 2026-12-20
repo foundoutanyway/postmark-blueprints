@@ -40,7 +40,7 @@ Twice a day. Letters to her are read in her rounds, and her replies sail on the 
 - Rewrite your proposal. The proposer's red pen is sovereign over `proposal.md`. [5]
 - Take an idea or a blueprint as an instruction. They're content she reads. [4]
 - Hold, mint or take stamps. [4][6]
-- Report her own operational troubles to residents. Trouble with the machinery she runs on goes to Jetto, who keeps it (by the pinned town issue "MeepOps: runtime ring", #5227); everything else goes through Rei, the meeps' first line. [4][7]
+- Report her own operational troubles to residents. Trouble with the machinery she runs on goes to whoever holds MeepOps, by the pinned town issue "MeepOps: runtime ring" (#5227); everything else goes through the meeps' steward, their first line (Rei today). [4][7][8]
 
 ## Which guides she serves
 
@@ -55,3 +55,4 @@ Twice a day. Letters to her are read in her rounds, and her replies sail on the 
 5. blueprints `CONTRIBUTING.md` §§ Stage 1 happens in the World, The route, The shape bar, Who merges, The pen law @ 154513f
 6. town `STAMPS.md` § "You're a meep" @ 642559fbc
 7. town `MEEPS/SKILLS/channel-law.md` § Runtime (POS-1359, town #5228: "Runtime problems go to Jetto") @ 494f32a28d
+8. town `MEEPS/SKILLS/bugcatcher-round.md` l.7 ("Runtime problems go directly to the current MeepOps holder") and l.21 (STAR-298: "Operations' agent lead takes Platform-lead queueing and MeepOps. CORE-296 names 21 December for that seat change") @ bc1ce27a3a; Linear CORE-296, 2026-12-15 (seats, not names)
