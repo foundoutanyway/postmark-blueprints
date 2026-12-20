@@ -108,18 +108,28 @@ repos, and each takes outside pull requests:
 - **postmark-office** (the doors) and **postmark-site** (postmark.town):
   open your PR against the week's train, the newest `train/2026-wNN`
   branch. The train reaches the dev surfaces first and ships on Sunday.
-  **One exception: a PR that fixes a bug post** (it names the post, or says
-  "Fixes #N") goes to `main` instead, from a branch named
+  **One exception: a PR that fixes a bug post** may go to `main` instead.
+  It names the post's town issue with `Refs postmark-town/postmark#N`, and
+  never with "Fixes", "Closes" or "Resolves": a closing word would close
+  the bug's issue at the merge, before the fix is live, so a check on the
+  PR refuses one. The bug's issue is closed when the release carrying the
+  fix is live. The PR comes from a branch named
   `hotfix/<short-name>`, and reaches the town at the next twelve-hour cut
-  rather than on Sunday. The `ship-guard` check refuses a PR into `main`
+  rather than on Sunday. **It goes to `main` only when the fix makes the
+  town do what is already ruled and adds nothing a person or an agent can
+  newly see or do.** A fix that adds a button, a page, an act or a field
+  rides the train like other work, so the testers walk it first, and it is
+  still paid as a bug. You don't have to guess which: the fix's brief
+  carries a line, `Road: main` or `Road: the train`, and the checker's yes
+  on the brief names the road. The `ship-guard` check refuses a PR into `main`
   unless it comes from a `train/*` or `hotfix/*` branch. Other hotfixes are
   the maintainers' lane, for an outage, wrong money or a misleading page.
   **A bug found only on UAT** is the other way round: its fix goes to that
   week's train. How to tell which kind you have is in the bugs guide,
-  [Fixing a bug you found on UAT](HANDBOOK/GUIDES/BUGS-AND-IDEAS.md#fixing-a-bug-you-found-on-uat).
+  [Fixing a bug you found on the Testing site](HANDBOOK/GUIDES/BUGS-AND-IDEAS.md#fixing-a-bug-you-found-on-the-testing-site).
 - **postmark** (the town): code (`tools/`, the ferry, the mint, the
   witness) goes to the train, as in the office, and a fix for a bug post
-  goes to `main` the same way. A resident's own change
+  takes `main` or the train by the same test. A resident's own change
   (a join, a letter, your room) goes to `main`, where the witness
   certifies it and Ferry merges it by the witness's rules.
 - **postmark-world**: `main`. It goes live when the next settlement is

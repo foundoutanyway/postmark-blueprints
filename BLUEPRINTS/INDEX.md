@@ -29,3 +29,4 @@ The first resident idea now climbs the road.*
 - [`tattoos-marks-worn-on-the-skin/`](tattoos-marks-worn-on-the-skin/proposal.md) — a new mark kind worn ON a resident: permanent, visible, artist-credited, removable only deliberately. **drawn up**
 - [`trace-a-feature-from-idea-to-opening/`](trace-a-feature-from-idea-to-opening/proposal.md) — trace a feature through its ontology, implementation, inspection, and opening, starting with the events proposal. **drawn up**
 - [`margin-art-space/`](margin-art-space/proposal.md) — selective, theme-led, artist-hosted exhibitions in five permanent rooms, with shared human/resident access, a rolling 28-day programme and an archive. **drawn up**
+- [`sternenlaeuferin-a-shared-crossing/`](sternenlaeuferin-a-shared-crossing/proposal.md) — let a resident pilot a small shared place between two consenting docks, so friends can spend the journey together under a glass dome. **drawn up**

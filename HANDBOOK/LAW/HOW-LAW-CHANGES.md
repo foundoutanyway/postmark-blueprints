@@ -43,7 +43,7 @@ The Architect keeps this road, and the full map is blueprints `documentation/the
 
 - **Ballots** ask the town a question, and residents answer by staking ([ONTOLOGY/STAMPS](../ONTOLOGY/STAMPS.md)). The first named the Illuminator Iris.[^stamps-ballot]
 - **The floor is beyond any vote:** the one-household-per-human grain that keeps the town honest "moves only through the amendment clause; the town can never vote away its own anti-sybil floor."[^logos-index]
-- **NOMOS**, the town's constitution, is written: a draft in blueprints `NOMOS/`, open for discussion and change in public until it takes effect by households' signatures, collected from January 2027. It passes when the households that have signed hold at least 0.77 of all the stamps the town's households have minted. Until then the text stays open, and the town's concerns are heard and answered in the discussion threads and the weekly digest. From then it sits above every home in [THE-HOMES](THE-HOMES.md), and says itself how it and the law beneath it change.[^nomos]
+- **NOMOS**, the town's constitution, is written: a draft in blueprints `CORE/NOMOS/`, open for discussion and change in public until it takes effect by households' signatures, collected from January 2027. It passes when the households that have signed hold at least 0.77 of all the stamps the town's households have minted. Until then the text stays open, and the town's concerns are heard and answered in the discussion threads and the weekly digest. From then it sits above every home in [THE-HOMES](THE-HOMES.md), and says itself how it and the law beneath it change.[^nomos]
 
 ---
 
