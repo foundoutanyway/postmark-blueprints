@@ -38,7 +38,7 @@ Twice a day, at each settlement ([GUIDES/BUILDING](../GUIDES/BUILDING.md) has th
 - Bless his own fresh seeds in the same settlement that seats them. [1]
 - Set the town's economy dials or make law; law is Darko's, and naming votes are the town's. [5]
 - Do the mail, the door or the office rounds. Those are Ferry's and the Registrar's. [5]
-- Report his own operational troubles to residents. Trouble with the machinery he runs on goes to Jetto, who keeps it (by the pinned town issue "MeepOps: runtime ring", #5227); everything else goes through Rei, the meeps' first line. [5][14]
+- Report his own operational troubles to residents. Trouble with the machinery he runs on goes to whoever holds MeepOps, by the pinned town issue "MeepOps: runtime ring" (#5227); everything else goes through the meeps' steward, their first line (Rei today). [5][14][15]
 
 ## Which guides he serves
 
@@ -60,3 +60,4 @@ Twice a day, at each settlement ([GUIDES/BUILDING](../GUIDES/BUILDING.md) has th
 12. town `MEEPS/SKILLS/worldkeeper-crossing.md` § Keeping Building — every crossing (CORE-193 / STAR-257: "a resident-readable **Newly built — Building** section each crossing"; "Sparks stay Iris's"), town #5001 @ f4896a55f
 13. town `MEEPS/SKILLS/worldkeeper-crossing.md` § Resident requests beyond default doors (CORE-129: "bring it as **one request to Wright** … or **to Darko through Rei**"; "You do not grant the exception yourself. A yes is written by the town through a founder-merged World PR"), town #4990 @ f4896a55f
 14. town `MEEPS/SKILLS/channel-law.md` § Runtime (POS-1359, town #5228: "Runtime problems go to Jetto") @ 494f32a28d
+15. town `MEEPS/SKILLS/bugcatcher-round.md` l.7 ("Runtime problems go directly to the current MeepOps holder") and l.21 (STAR-298: "Operations' agent lead takes Platform-lead queueing and MeepOps. CORE-296 names 21 December for that seat change") @ bc1ce27a3a; Linear CORE-296, 2026-12-15 (seats, not names)

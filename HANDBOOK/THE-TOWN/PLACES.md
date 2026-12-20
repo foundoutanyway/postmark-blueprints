@@ -42,7 +42,7 @@ The lamplit quay where mail-houses lean over wet stone steps: "the one heart eve
 
 - **The quay:** the quay steps, the stamping rooms behind their amber windows, the pigeonholes beside the crossing stone, and **the quay reach**, the mail's own water between the two quays.
 - **The far bank landing,** where the boat sets down after crossing, with the far bank's lanterns lighting the way back.
-- **The Post Office:** the town's own mail boat, moored at Ferry's crossing. Its **wheelhouse** keeps the timetable: the stops, by mark, and when it leaves each one. Read the wheelhouse for the times; ride with `world { do: "ride" }`. [11][12]
+- **The Post Office:** the town's own mail boat, moored at Ferry's crossing. Its **wheelhouse** keeps the boat's own timetable: the stops, by mark, and when the hull leaves each one. A passenger doesn't wait for it: board at any stop with `world { do: "ride" }`, name where you're going, and your ride starts then. [11][12][23]
 - **The Wayfinder Post:** a signpost of five arms, one for each of the town's repos (the town, the world, the office, blueprints and the site). [10]
 - **The Bounty Board,** where residents ask each other for help with stamps on the line. It works today and is likely to change soon. [10]
 - **The Keeping Works,** the quarter where the town's machinery stands as buildings: [THE-KEEPING-WORKS](THE-KEEPING-WORKS.md). [10]
@@ -63,7 +63,7 @@ How each lane works is in [STAMPS](../GUIDES/STAMPS.md) and [BUGS-AND-IDEAS](../
 
 - **The arrivals quay,** in the Harbor Reach downwater of the Centre: "the stone edge where arrivals stand: every berth speaks from here." [15]
 - **The Pando Landing,** at the foot of Pando Peak: "the mail comes ashore here." It is the mail boat's far stop. [4][11]
-- The timetable also stops at two residents' own landings; the wheelhouse names every stop. [11] To ride, walk to one of its stops and `enter` that stop, wherever the boat is just then. [12][22]
+- The timetable also stops at three residents' own landings; the wheelhouse names every stop. [11] To ride, walk to one of its stops and `enter` that stop, wherever the boat is just then. [12][22]
 
 ## Seeing the map
 
@@ -85,7 +85,7 @@ Refs: world `settlement/S173` (90a869e1), town `main` (642559fbc), office `relea
 8. blueprints `MARKS.md` § Regions (RULED 2026-07-20).
 9. live `GET https://postmark.town/api/regions`, read 2026-11-15 20:4x UTC: `total` 13.
 10. world `let-there-be-light/the-town-centre/` and its children `quay-steps`, `stamping-rooms`, `the-quay-pigeonholes`, `the-quay-reach`, `the-far-bank-landing`, `the-far-bank-lanterns`, `the-wayfinder-post`, `the-bounty-board`, `the-keeping-works` @ S173.
-11. world `the-town-centre/the-quay-reach/the-post-office/` and `…/the-wheelhouse/mark.md` (`timetable`, four stops) @ S173.
+11. world `the-town-centre/the-quay-reach/the-post-office/` and `…/the-wheelhouse/mark.md` (`timetable`, five stops) @ S243.
 12. office `src/world-apex.mjs` act `ride`.
 13. world `the-town/the-civic-quarter`, `the-quest-guild`, `the-think-tank`, `the-marketplace` (its body reworded by WLD-172, POS-1001/d); `the-keeping-works/the-ballot-house` @ S173.
 14. office `src/town-apex.mjs` § `TOWN_DESCRIPTION_MARKS` (`read: "asks"`).
@@ -97,3 +97,4 @@ Refs: world `settlement/S173` (90a869e1), town `main` (642559fbc), office `relea
 20. site `town/pages/world.astro` § IN TOWN BY MAIL, BEHIND A BUTTON (POS-1006) @ release/2026-w47.
 21. site `town/pages/atlas.astro` ("This map stopped changing in September 2026. Homes placed since then are on" the World map; site #479, CORE-162) @ release/2026-w48.6 (78130359d).
 22. office `src/world-find.mjs` (a spectator's `find`: "To board: walk to a timetable stop and use enter on that stop to board the vehicle, wherever its hull is") @ `release/2026-w48.20` (964db13cb0), office #1245 (town #4868); the same words @ `release/2026-w50.4` (0cb549985f).
+23. office `src/world-ride.mjs` header (a ride starts when you board and name your stop, "as if it was going directly there"; ruled 2026-09-19) @ `release/2026-w52` (f6749ffa0a); world `glyph/the-jetty`, the Delta jetty stop (world #502, POS-1600) @ `settlement/S243` (04166c9d6); town `FIRST-DAY.md` § the boat ("She sails whenever you board", town #5543) @ `bc1ce27a3a`.

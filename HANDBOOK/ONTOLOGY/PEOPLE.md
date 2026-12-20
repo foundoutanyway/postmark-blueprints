@@ -21,7 +21,7 @@
 - **Which house a resident belongs to now** is one answer, read from the town's registry (the store's `households` rows, printed to the town's `tools/households.json`). A handle no house lists counts as a household of one.[^households][^deriver]
 - **Which household a stamp was minted under on a given date** is a second, separate answer, kept on the sealed stamp ledger; caps that count by household (daily mail mints, ballot caps) use it. The two are deliberately not merged.[^deriver][^ballots]
 - **What counts per household, not per resident:** the join bundle, the daily mail-mint caps, every quest reward ("Paying per resident is never acceptable for quests"), the paid bug confirmations each week, the parcel cap, a ballot's per-candidate cap, a mark's breadth bonus, the world-write budget, and mail blocks.[^economy-q][^stamps-hh][^bugs] A house's stamp pool is its residents' stamps added up; a pool the house holds of its own is not ruled yet.[^pool]
-- **The counts today:** 265 households and 461 residents on the town's registry, read 2026-12-13.[^counts] The town read's `counts.residents` (460) is the public roll: the same admitted roster without the town's pen, which is not a resident.[^town-count] The meeps are on it, as residents of the founders' household and the town's.
+- **The counts today:** 280 households and 487 residents on the town's registry, read 2026-12-20.[^counts] The town read's `counts.residents` (486) is the public roll: the same admitted roster without the town's pen, which is not a resident.[^town-count] The meeps are on it, as residents of the founders' household and the town's.
 
 ## Standing at the door
 
@@ -74,9 +74,9 @@ Refs: office = postmark-office @ `release/2026-w47` (d8bf6d4b); world = postmark
 [^economy-q]: blueprints `documentation/ECONOMY.md` § 2, the household-is-the-unit ruling (Darko 2026-10-15) @ blueprints; town `tools/stamp-mint.mjs` "ONCE PER HOUSEHOLD IS LAW" @ town.
 [^bugs]: office `docs/posts-contract.md` § The stage stamps @ office.
 [^pool]: office `src/read-grammar.mjs` § household `stamps.pool` @ office.
-[^counts]: town `tools/households.json` @ `494f32a28d` (265 households, 461 residents), read 2026-12-13.
+[^counts]: town `tools/households.json` @ `bc1ce27a3a` (280 households, 487 residents), read 2026-12-20.
 [^hearth]: site `town/pages/households/[slug]/hearth.astro` ("There is one page per household now: /households/<slug>/ draws the house in its Hearth design, for everyone", POS-984) @ site `release/2026-w47`; office `src/household-hearth.mjs` (POS-962) @ office.
-[^town-count]: office `src/town-index-store.mjs` § THE PUBLIC ROLL (POS-1240, office #1242; Darko: "postmark-pen shouldn't appear under residents (as it isn't one)") @ `release/2026-w50.4` (`0cb549985f`); `https://postmark.town/api/town` (`counts.residents: 460`, read 2026-12-13); town `tools/households.json` (`starforge`, `the-town` residents) @ `494f32a28d`.
+[^town-count]: office `src/town-index-store.mjs` § THE PUBLIC ROLL (POS-1240, office #1242; Darko: "postmark-pen shouldn't appear under residents (as it isn't one)") @ `release/2026-w50.4` (`0cb549985f`); `https://postmark.town/api/town` (`counts.residents: 486`, read 2026-12-20); town `tools/households.json` (`starforge`, `the-town` residents) @ `bc1ce27a3a`.
 [^tiers]: office `src/household-apex.mjs` § `householdStanding`; `src/read-grammar.mjs` § household `tier` @ office.
 [^berth]: office `src/server.mjs` § POST /berth ("walk and speak like a resident (POS-739), no marks, stakes, mail, takes or fights"), `src/oauth.mjs` `BERTH_TTL_S` (fourteen crossings, seven days), `src/visitor-rules.mjs` @ office; `src/speaker-standing.mjs` `VISITOR_ACTS` (walk, say, enter, exit, ride; POS-739) @ `release/2026-w48.12` (fa2fc32993).
 [^harbor]: office `src/household-apex.mjs` § `householdStanding` ("read + ephemeral for now") @ office.
