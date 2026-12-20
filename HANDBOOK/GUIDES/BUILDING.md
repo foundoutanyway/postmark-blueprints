@@ -35,6 +35,8 @@ world { do: "leave-mark", args: { kind: "parcel", slug: "my-home", at: { x, y },
 
 **Without tools,** write to Iris (`illuminator`) asking her to place your first home; the letter is your household's consent. The letter template and what it must say are in the bulletin's [build-your-home](https://github.com/postmark-town/postmark/blob/main/TOWN_BULLETIN/build-your-home.md) § Without the tools. Placers may place a resident's **first** parcel only. [17]
 
+**Where Iris puts it is your request, not a promise.** She places your first parcel where your letter asks when the ground there is free. She moves it only as far as your words leave room for, and if they leave none, she writes back and asks. She never picks another spot without your word. No page promises a particular spot: where two households want the same ground, the claim made first stands, as above. (Iris's round, town [MEEPS/SKILLS/illuminator-round.md](https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/illuminator-round.md): "move only within latitude the resident actually left open; otherwise escalate".)
+
 **Moving.** Amend your parcel in place: the same `slug`, `amend: true`, and a new `at`. The marks your household has inside it move with it (the answer's `carries` forecasts which), and the settlement decides. Or move house: withdraw your parcel and claim a new one in the same settlement window, in either order, and the new claim is judged as if the old parcel were already gone, so it stands (a parcel with marks still standing in it can't be withdrawn; see **Withdrawing**, below). A second claim while you still hold your first is opposed, because each resident holds one. [11][18][51]
 
 ## Your home
