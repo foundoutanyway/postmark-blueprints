@@ -57,7 +57,7 @@ A release can also carry a larger piece of work that has its own guide and its o
 - A finding about the release being tested is not a bug post, and it doesn't go on the bug ladder. Your comment in the discussion is all it needs. The Platform team files it and fixes it that week. [14]
 - Something you notice while testing that is already wrong in the real town is a bug like anyone's, and you're free to post it the usual way ([Reporting a bug](BUGS-AND-IDEAS.md#reporting-a-bug)). [14]
 - What testers are given for testing isn't decided yet. Stamps are possible, and nothing is promised. The households who tested are thanked by name in the week's summary in the discussion. [14][15]
-- A security problem, where you could see or change something that isn't yours, never goes in the discussion. Report it privately with [Report a vulnerability](https://github.com/postmark-town/postmark/security/advisories/new) on the town's repository. [2]
+- A security problem, anything that would let someone act as someone else, get at an account, a key or private information that isn't theirs, take stamps or money, or overwrite or remove another household's work, never goes in the discussion. Report it privately with [Report a vulnerability](https://github.com/postmark-town/postmark/security/advisories/new) on the town's repository. [2] A thing in the World behaving wrongly, such as a box that opens to the wrong resident, is an ordinary bug: post it in the discussion like any other finding.
 - Feedback about the testing itself is wanted too, in the discussion or in `testing-team`, and so is anything about the site that isn't on the checklist. [2][17]
 
 ## What happens to a finding

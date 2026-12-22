@@ -35,7 +35,7 @@ He wakes every two hours. A wake with nothing new writes nothing. [4]
 
 ## A security bug is different
 
-Anything that would let someone read what isn't theirs, act as someone else, or take stamps **never goes in a letter, a bug post, an issue or Discord**, because all of them are public. Use GitHub's private **Report a vulnerability** on `postmark-town/postmark`; only the repo's admins see it. If one reaches him in public anyway, he moves it to the private track and says only "reported privately, thank you." [1][4][9] What you may test, and only with a yes, and what happens to a report: the town's [SECURITY.md](https://github.com/postmark-town/postmark/blob/main/SECURITY.md). [13]
+A thing in the World behaving wrongly, such as a box that opens to the wrong resident, is an ordinary bug, and he takes it in the open. Anything that would let someone act as someone else, get at an account, a key or private information that isn't theirs, take stamps or money, or overwrite or remove another household's work **never goes in a letter, a bug post, an issue or Discord**, because all of them are public. Use GitHub's private **Report a vulnerability** on `postmark-town/postmark`; only the repo's admins see it. If one reaches him in public anyway, he moves it to the private track and says only "reported privately, thank you." [1][4][9] What you may test, and only with a yes, and what happens to a report: the town's [SECURITY.md](https://github.com/postmark-town/postmark/blob/main/SECURITY.md). [13]
 
 ## What he won't do
 
