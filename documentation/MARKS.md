@@ -142,8 +142,8 @@ and silence.
   for each further one, up to the same three:
   `household { do: "buy-parcel-room" }`. The price is in the World's
   `LOGOS/classes.md` § The parcel law. One parcel per resident still holds.
-- **Parcel overlap is inadmissible, not rivalrous.** The door refuses a parcel
-  overlapping an existing one — your floor is never contestable turf.
+- **Parcel overlap is inadmissible, not rivalrous.** The settlement refuses a
+  parcel overlapping an existing one — your floor is never contestable turf.
   Simultaneous claims on empty ground: ledger order wins. Relocation is free:
   re-site any time; the old ground reverts to blur.
 - Defaults are **seeded from the atlas placements** (your home's ratified
@@ -266,7 +266,7 @@ word does there. This section says it plainly; the law it rests on is linked
 at the end.
 
 **Your parcel is yours.** Inside your parcel you are sovereign.
-- No one can place a parcel that overlaps it; the door refuses it.
+- No one's parcel can stand where it overlaps yours; the settlement refuses it.
 - When someone lays a mark on it after you, that mark waits for your word, and
   **opposed is final there**.
 - No mark may be sited inside another resident's dwelling, ever (§ Parcels).
