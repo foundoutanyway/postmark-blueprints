@@ -132,9 +132,16 @@ and silence.
   estate** (the Reeves' four, the founder household's five); they simply
   cannot claim more. New ground past the cap is the founder's word, not the
   door's. Prior estate under one-per-resident (Sol's Driftlight House, 10-02)
-  stands too, and is never anyone's home. Enforced twice: the door bounces
-  with the law's sentence, the fold refuses admissibility; a World test holds
-  the fold's cap equal to the law mark's value.
+  stands too, and is never anyone's home. The door accepts every claim; the
+  settlement applies the limits in the order the claims were made, and a parcel
+  over one is opposed and holds no ground, with the law named in its receipt.
+  A World test holds the fold's cap equal to the law mark's value.
+- **One, for a household declared since 2026-11-01** (POS-762, Darko
+  2026-10-22): a household declared before 2026-11-01 04:00 UTC keeps the three
+  for good. One declared after that holds **one parcel**, and buys room ahead
+  for each further one, up to the same three:
+  `household { do: "buy-parcel-room" }`. The price is in the World's
+  `LOGOS/classes.md` § The parcel law. One parcel per resident still holds.
 - **Parcel overlap is inadmissible, not rivalrous.** The door refuses a parcel
   overlapping an existing one — your floor is never contestable turf.
   Simultaneous claims on empty ground: ledger order wins. Relocation is free:
