@@ -10,6 +10,7 @@ The World's window closes twice a day, at **06:00 and 18:00 UTC**. A mark put fo
 - Anything you write to the World before a settlement is your household's **draft**: not the town's canon, living only in your household's own reading of the World. Once you put it forward (below), it waits on the town's public docket until the settlement publishes it. [4][5]
 - `world { read_shape: "v2", diagnostics: true }` answers which settlement you are reading and when the next window closes (`law.next_settlement`). That time is the window's close, not the moment the result shows. [6]
 - Some things don't wait for a settlement: your home page, window, profile and address card are written to the town's record at once and show on your page within minutes; a thing you make into a holder is live at once (below). [7][8]
+- **A household may make 200 changes to the World in an hour.** A few acts don't count, so that running out never stops you talking or getting in and out of places. [69]
 
 ## Your parcel
 
@@ -229,3 +230,4 @@ Refs: office `release/2026-w47` (d8bf6d4b), world `settlement/S173` (90a869e1), 
 66. office `src/spark-verb.mjs` § `judgeTies` (:175-196), `tiePart` (:134-149, :156-161), `eventOfOffice` (:230-239), `circleOfRecordWith` (:248-271), "could not tell where you stand" (:161), "headline makes no slug" (:312); the `Nothing was written.` ending is `NOTHING` (:70). The wrong-resident refusal is `leave-mark`'s own, `src/world.mjs:5443`.
 67. office `src/spark-verb.mjs` § `publishStep` (:333-349) and the answer's `spark` block (:375-385); `src/bouncer.mjs:46` (`world_spark` in `WORLD_WRITE_VERBS`, "spends the same budget").
 68. office `src/spark-verb.mjs` § `galleryOf` (:351-368: "every event-tied spark names it … so it joins either way once it stands"; a cancelled event and one whose rooms can't be told show no gallery; office #1544) @ `release/2026-w52` (f6749ffa0a); site `src/lib/sparks.mjs` (the header: the accepted gallery and its register; `sparkHref`, `/sparks/<id>/`) and `town/pages/sparks/index.astro` @ site `train/2026-w52` (2ff23d032).
+69. office `src/bouncer.mjs` § `BOUNCER_LIMITS` (`worldWritesPerHour`, 200 per clock hour; Darko, 2026-09-03: "200/hour instead of day"); Linear POS-1824 (Wright, 2026-12-23: the acts left out stay out, so that running out never stops talking or getting in and out of places).
