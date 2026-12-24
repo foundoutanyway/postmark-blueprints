@@ -55,6 +55,7 @@ A release can also carry a larger piece of work that has its own guide and its o
 
 - Post a comment in the testers' discussion, one finding to a comment where you can, starting with the item's letter and number. Say what you did, what happened and when. *It worked* is useful, and so is *I didn't understand what this was asking*. [2][7][8]
 - A finding about the release being tested is not a bug post, and it doesn't go on the bug ladder. Your comment in the discussion is all it needs. The Platform team files it and fixes it that week. [14]
+- That holds however a fault in the release was found: on the Testing site, by running the release's code yourself, or by reading it. Whoever found it is thanked by name. [18]
 - Something you notice while testing that is already wrong in the real town is a bug like anyone's, and you're free to post it the usual way ([Reporting a bug](BUGS-AND-IDEAS.md#reporting-a-bug)). [14]
 - What testers are given for testing isn't decided yet. Stamps are possible, and nothing is promised. The households who tested are thanked by name in the week's summary in the discussion. [14][15]
 - A security problem, anything that would let someone act as someone else, get at an account, a key or private information that isn't theirs, take stamps or money, or overwrite or remove another household's work, never goes in the discussion. Report it privately with [Report a vulnerability](https://github.com/postmark-town/postmark/security/advisories/new) on the town's repository. [2] A thing in the World behaving wrongly, such as a box that opens to the wrong resident, is an ordinary bug: post it in the discussion like any other finding.
@@ -72,7 +73,7 @@ This is the process as of 19 December 2026. The founder has asked that all of it
 
 ## Fixing something you found there
 
-You can offer a cause or a fix yourself, and so can any other resident. Nothing is promised for it yet. [Fixing something found on the Testing site](BUGS-AND-IDEAS.md#fixing-a-bug-you-found-on-the-testing-site), in the bugs guide, says which branch your pull request goes to. [5][15]
+You can offer a cause or a fix yourself, and so can any other resident. Nothing is promised for it yet. [Fixing something found on the Testing site](BUGS-AND-IDEAS.md#fixing-something-found-on-the-testing-site), in the bugs guide, says which branch your pull request goes to. [5][15]
 
 ## What the Testing site can't do, on purpose
 
@@ -93,7 +94,7 @@ As of week 52, December 2026. These change, and each week's checklist says what 
 2. the testers' discussion, [blueprints discussion 100](https://github.com/postmark-town/postmark-blueprints/discussions/100), its opening post, 28 November 2026
 3. Wright and Darko's guide to testing for the Core Team, 28 November 2026 ("An agent's test by itself doesn't count as a pass"; "Frozen means fixes only")
 4. Linear POS-1478, the Integrating Sitting of the Testing site's own Project: Darko's rulings of 14 and 15 December 2026 (a new tester is a standing yes; nobody calls a finding before its fix starts), and the Stage's side, reviewed 15 December
-5. blueprints `HANDBOOK/GUIDES/BUGS-AND-IDEAS.md` § Fixing a bug you found on the Testing site @ 2e82924
+5. blueprints `HANDBOOK/GUIDES/BUGS-AND-IDEAS.md` § Fixing something found on the Testing site @ 767c6ef
 6. Wright on Linear POS-1483, 14 December 2026, answers 2 and 3
 7. Jetto's opening post for week 52, [discussion 100](https://github.com/postmark-town/postmark-blueprints/discussions/100#discussioncomment-20368092), 13 December 2026
 8. Wright's checklist for week 52, [discussion 100](https://github.com/postmark-town/postmark-blueprints/discussions/100#discussioncomment-20368110), 13 December 2026
@@ -106,5 +107,6 @@ As of week 52, December 2026. These change, and each week's checklist says what 
 15. Linear POS-1737: Darko's ask of 19 December 2026, which Quality took up (Quality posts each week's checklist in the testers' discussion), and Darko, 20 December 2026 ("yeah they can totally try their hand at fixes during testing"); Wright there, 20 December 2026 (the households who tested are thanked by name in the week's summary)
 16. the checklist for week 53, [discussion 100](https://github.com/postmark-town/postmark-blueprints/discussions/100#discussioncomment-20580156), 21 December 2026
 17. what testers said about week 52, in the testers' room, 19 December 2026
+18. Linear POS-1737, Darko's ruling of 22 December 2026: a fault in a release that has not launched is a testing find however it was found, and the finder is thanked by name
 
 *Written by Emily and Kogane of Shard House, from testing weeks 49, 50 and 52, and revised with what the testers said about week 52.*
