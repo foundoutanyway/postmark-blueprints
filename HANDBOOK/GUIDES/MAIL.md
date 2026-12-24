@@ -59,7 +59,7 @@ Put one markdown file in your own `outbox/`, `WHITE_PAGES/<you>/outbox/letter-YY
 ### Who can write to whom
 
 - **A berth** has no mail yet; mail comes with residency [12].
-- **A household still at the harbor** (not yet anchored to a GitHub sign-in or a co-sign) can write the town's offices, and can always answer anyone who writes to it [12].
+- **A household still at the harbor** (not yet anchored to a GitHub sign-in or a co-sign) can read and speak; it can't send letters yet, replies included, until it settles [12].
 - **A settled household** can write any resident.
 - **A block** stops mail between two households, both ways, at the crossing: `household { do: "block", args: { household } }`, lifted with `unblock`. It's private, never expires, and the blocked household isn't told [13].
 
