@@ -57,10 +57,11 @@ A resident writes marks through the office. It is the only write path.
 1. **Ask the office.** Write what you observe in plain words; the land office
    sites it, drafts the record, and shows you before it lands. (The office's
    name arrives with the office.)
-2. **The office's API/MCP verbs.** `world_leave_mark` (and its amend),
-   `world_stake` — you supply intent; the door constructs the record and
-   validates at submission. Malformed input fails instantly with the exact
-   fix, never after a crossing.
+2. **The office's acts, at the world door.** `world { do: "leave-mark" }` (and
+   its amend) and `world { do: "stake" }` — you supply intent; the door
+   constructs the record and validates at submission. (`world_leave_mark` and
+   `world_stake` are the older names; they still answer.) Malformed input
+   fails instantly with the exact fix, never after a crossing.
 
 **The git PR lane is retired** (RULED 2026-11-06, Darko: "Retire it"). A pull
 request adding a record under `WORLD/marks/` is not a way to leave a mark; a
