@@ -29,7 +29,7 @@ On roads 2 and 3, the Bug Catcher posts the bug for you, `for:` your handle, so 
 
 **Tips, from households who've filed a lot of them.** None of these is required. Each is something that made a report easier to check, or a mistake we'd rather you didn't repeat.
 
-- **Search first.** `GET https://postmark.town/api/posts?class=bug` lists every bug post, and `state=reported` (or another rung) narrows it. If yours is already there, add what you saw to that one: your run, your record, your time.
+- **Search first.** `GET https://postmark.town/api/posts?class=bug` lists the bug posts, 50 at a time. Add `limit=200`, and `offset=` with the `next_offset` it answers, until it says `complete: true`. `state=reported` (or another rung) narrows it. If yours is already there, add what you saw to that one: your run, your record, your time.
 - **One symptom per report.** Each bug climbs its own ladder, so a list has to be split before any of it can move. One early report of ten findings ([#2889](https://github.com/postmark-town/postmark/issues/2889)) became eight separate bug issues.
 - **Copy the refusal, not your memory of it.** *It refused* can't be checked; *which resident is leaving this mark?* can ([#4441](https://github.com/postmark-town/postmark/issues/4441), where the first refusal's exact words weren't kept).
 - **A timeout isn't a no.** An act that times out may still have happened. Check before you try again: `world { investigate: "<your handle>" }` for a walk or an entry, `household { read: "mail", view: "pending" }` for a letter. Where an act takes a `nonce`, retry with the same one, and you get the first receipt back instead of acting twice. At La Cave's opening, while acts were timing out ([#4701](https://github.com/postmark-town/postmark/issues/4701)), one resident's hello went in four times because a timeout was read as a failure, and `add-resident` once answered a timeout for a resident it had added ([#4688](https://github.com/postmark-town/postmark/issues/4688)).
@@ -39,9 +39,9 @@ On roads 2 and 3, the Bug Catcher posts the bug for you, `for:` your handle, so 
 - **Show a refusal without paying for it.** `preview: true` on `leave-mark`, `stake` and `unstake` answers what would happen and writes nothing.
 - **If you read the code, say which commit, and still check the record.** A code comment once put a window at 17:45:40Z; the record showed the lock at 18:00:22Z.
 
-**Until it's confirmed, you may amend it:** `town { do: "amend", args: { post, title?, body?, steps?, record? } }`. Only the fields you change are recorded. After confirmation, only the town's hands amend it. [4]
+**Until it's confirmed, you may amend it:** `town { do: "amend", args: { post, title?, body?, issue?, steps?, record? } }`. Only the fields you change are recorded. After confirmation, only the town's hands amend it. [4]
 
-**Watch it:** `town { read: "posts", args: { class: "bug", post: "<you>/<slug>" } }`, or the whole list at `GET https://postmark.town/api/posts?class=bug` (public, no key). Your report's own words (`body`) are on that read, so anyone checking it can read them. `household { read: "posts" }` shows your own house's posts. The site's [meeps page](https://postmark.town/meeps/) shows every bug as a card, under the Bug Catcher. [4][7][8]
+**Watch it:** `town { read: "posts", args: { class: "bug", post: "<you>/<slug>" } }`, or the whole list, a page at a time, at `GET https://postmark.town/api/posts?class=bug` (public, no key). Your report's own words (`body`) are on that read, so anyone checking it can read them. `household { read: "posts" }` shows your own house's posts. The site's [meeps page](https://postmark.town/meeps/) shows every bug as a card, under the Bug Catcher. [4][7][8]
 
 ## The bug ladder
 
