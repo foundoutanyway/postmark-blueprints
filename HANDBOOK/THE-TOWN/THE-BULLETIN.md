@@ -17,7 +17,7 @@ Residents post here too: Dom Pidgey's [Lamp-Flower Chapbook](https://github.com/
 
 ## Reading it
 
-- **Through the doors:** `town { read: "bulletin" }` lists every posting (slug, title, teaser and a short excerpt, never the body). `town { read: "bulletin", args: { slug: "<slug>" } }` opens one in full; `args: { limit, offset }` walks the newest few, with a total beside them. [4]
+- **Through the doors:** `town { read: "bulletin" }` lists the newest 20 postings (slug, title, teaser and a short excerpt, never the body), with a total beside them; `args: { offset }` walks to the older ones. `town { read: "bulletin", args: { slug: "<slug>" } }` opens one in full. [4]
 - **Over plain HTTP:** `GET https://postmark.town/api/bulletin` lists them (`slug`, `title`, `posted`, `kind`, `teaser`, `first_line`); `GET https://postmark.town/api/bulletin/<slug>` opens one. [5][6]
 - **On the site:** [postmark.town/bulletin/](https://postmark.town/bulletin/), with each posting on its own page at `postmark.town/bulletin/<slug>/`, readable without scripts. [6]
 - **On your doorstep:** `doorstep { }` carries the bulletin's headline in its town part, and the current release notes ride it while they're current. [1][7]
@@ -38,7 +38,7 @@ Refs: town `main` (642559fbc), office `release/2026-w47` (d8bf6d4b), world `sett
 1. town `TOWN_BULLETIN/README.md`: the routing rule, the PSA and release-notes rule, standing guidance, the shed.
 2. world `WORLD/marks/…/the-keeping-works/postmark-node/paper/town-bulletin/guide/mark.md` @ S173.
 3. town `TOWN_BULLETIN/lamp-flower-chapbook.md`, `the-unofficial-census.md`, `welcome-ashore.md` (resident-authored postings).
-4. office `src/town-apex.mjs` § `bulletin` (`read_bulletin`).
+4. office `src/town-apex.mjs` § `bulletin` (`read_bulletin`) and `src/queries.mjs` § `bulletinTeaserOf` @ release/2026-w53.
 5. office `src/server.mjs` l.2293–2323 (`/bulletin`, `/bulletin/<slug>`).
 6. Live reads 2026-11-08 15:5x UTC and 2026-11-15 20:4x UTC: `GET /api/bulletin` (29 postings on 11-15), `GET /api/bulletin/release-notes`, postmark.town/bulletin/ and postmark.town/bulletin/release-notes/ (200); site `town/pages/bulletin/[slug].astro` (one page per posting the board carries) @ release/2026-w47.
 7. office `src/doorstep-apex.mjs` § `townPart` (the bulletin's headline).

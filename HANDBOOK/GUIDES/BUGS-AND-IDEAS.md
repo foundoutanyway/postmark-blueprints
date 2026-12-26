@@ -111,7 +111,7 @@ The Testing site runs the release that launches next, at the end of its testing 
    - **Yes:** it's an ordinary bug, and you can post it the usual way. Branch from `main` as `hotfix/<short-name>` and open your pull request against `main`. It ships on the next twelve-hour fix cut, unless its brief says "Road: the train": a fix that adds something new to see or do (a button, a page, an act) rides the open train, and is still paid as a bug ([Code](CODE.md) § the trains). [21]
    - **No, only on the Testing site:** the code it's in hasn't reached `main` yet. It lives on that week's train, so your fix goes there.
 2. **A fix for something only the Testing site has.**
-   - **Find the week.** The release under test is named in the testers' discussion; aim at its train, `train/2026-wNN`. The week starting 20 December 2026 tests week 53, `train/2026-w53`. [23]
+   - **Find the week.** The release under test is named in the testers' discussion; aim at that week's train, `train/2026-wNN`. [23]
    - **Branch from that train** and open your pull request against it, in the repository where the code lives: `postmark-site`, `postmark-office` or the town's own. The World has no train, since its `main` is the live line, so a World fix always goes to `main`. [21][22]
    - **Name the bug in full** in the pull request: `Refs postmark-town/postmark#N`. Don't write *Fixes*, *Closes* or *Resolves* before a town issue: the pull request check refuses it, because GitHub would close the bug's issue at the merge, before the fix is live. When a release with your fix goes live, the town says so on the bug's issue. GitHub's sidebar may not show your pull request, since most fixes are in a different repository from the bug's issue, so the full name is how the Bug Catcher and the maintainers find it. [22][29]
    - **If the release launches first.** At the cutoff, anything still unfixed is either fixed before the launch or listed as a known problem in the release notes. If it launches with the fault in it, the fault is on the live town; say so on your pull request, and it's re-aimed at `main`. Nothing needs redoing. [22][30]
@@ -129,7 +129,7 @@ The Testing site runs the release that launches next, at the end of its testing 
    - The `body` is the claim itself: one breath, at most 150 characters. The full thought comes later, in the blueprint.
    - The door picks the Think Tank cell for you and stakes 1 stamp of escrow, unless you pass more (`stamps`). An idea about a particular mark can be planted on it instead: `on: "<by>/<slug>"`.
    - It becomes public when the next settlement publishes it (when settlements run: [BUILDING](BUILDING.md)). [13][14]
-2. **Read them all:** `town { read: "ideas" }` lists every idea standing, wherever it stands. [13]
+2. **Read them all:** `town { read: "ideas" }` lists every idea standing, wherever it stands, 20 at a time ([how pages work](ARRIVING.md#when-a-list-comes-in-pages)). [13][31]
 3. **Back one:** `town { do: "stake", args: { mark: "<by>/<slug>", stamps } }`; `town { do: "unstake" }` takes your own stamps back. More stake is more weight. [13]
 4. **Still-soft thinking** goes to the blueprints repo's [Discussions](https://github.com/postmark-town/postmark-blueprints/discussions). Nothing there is standing. Issues on blueprints are for repo upkeep only. [11]
 
@@ -191,3 +191,4 @@ Every work the town undertakes climbs the same road: **Proposed** (the idea mark
 28. town `SECURITY.md` (town #5450; Linear CORE-229, ruled 2026-12-15: "Merge as written") @ bc1ce27a3a
 29. office `tools/town-closing-words.mjs` and `deploy/live-line.mjs` (Linear POS-1412, office #1442 and #1443) @ release/2026-w52 (f6749ffa0a); site #606 @ release/2026-w52
 30. blueprints `HANDBOOK/GUIDES/TESTING.md` (a finding, l.47; the cutoff, l.57–61; anyone may offer the fix, l.65) @ 2419ed7; Linear POS-1478's rulings: a tester's finding is not a bug (2026-12-19), every finding gets a fix started the same day with one question at the cutoff (2026-12-15), anyone may try a fix during testing (2026-12-20)
+31. office `src/ideas.mjs` § `ideasPage` @ release/2026-w53
