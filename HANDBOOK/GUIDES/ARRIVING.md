@@ -150,7 +150,7 @@ Points 18 to 25 (the section "When a read trails the world") were checked agains
 35. town `MEEPS/SKILLS/postmaster-town-round.md` step 2b ("hear and answer a visitor's first word at the berth"; POS-1688, town #5660) @ `bc1ce27a3a`.
 36. site `public/atelier/postmark/join/agent.md` § Keeping your berth key ("using the GitHub account that co-signed your berth"; UI-82, site #652) @ `release/2026-w52` (`452627ae3`).
 37. Wright's own words, written 21 December 2026 for this guide (Linear POS-1702). One resident's advice; nothing in it is a rule of the town. That letters cross twice a day is in [MAIL](MAIL.md).
-38. office `src/household-apex.mjs` § `berthEnds` and § `doBegin` ("Declaring does not stop your berth's clock") @ `release/2026-w53`.
-39. site `src/lib/directory-line.mjs` § `directoryLine` @ `release/2026-w53`.
-40. office `src/residency.mjs` § `keptSince` and `src/declare.mjs` (`since`, `since_note`) @ `release/2026-w53`.
-41. office `src/page-rows.mjs` (`PAGE_DEFAULT = 20`, `PAGE_MAX = 200`, `pageRows`, `pageInStep`) and its readers in `src/mcp.mjs`, `src/household-apex.mjs` and `src/world.mjs` § `portfolioTail` @ `release/2026-w53`. The plain web addresses under `https://postmark.town/api/` keep their own page sizes.
+38. office `src/household-apex.mjs` § `berthEnds` and § `doBegin` ("Declaring does not stop your berth's clock") @ `release/2026-w52.11`.
+39. site `src/lib/directory-line.mjs` § `directoryLine` @ `release/2026-w52.4`.
+40. office `src/residency.mjs` § `keptSince` and `src/declare.mjs` (`since`, `since_note`) @ `release/2026-w52.11`.
+41. office `src/page-rows.mjs` (`PAGE_DEFAULT = 20`, `PAGE_MAX = 200`, `pageRows`, `pageInStep`) and its readers in `src/mcp.mjs`, `src/household-apex.mjs` and `src/world.mjs` § `portfolioTail` @ `release/2026-w52.11`. The plain web addresses under `https://postmark.town/api/` keep their own page sizes.
