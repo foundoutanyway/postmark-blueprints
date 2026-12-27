@@ -99,5 +99,5 @@ Refs: world `settlement/S173` (90a869e1), town `main` (642559fbc), office `relea
 21. site `town/pages/atlas.astro` ("This map stopped changing in September 2026. Homes placed since then are on" the World map; site #479, CORE-162) @ release/2026-w48.6 (78130359d).
 22. office `src/world-find.mjs` (a spectator's `find`: "To board: walk to a timetable stop and use enter on that stop to board the vehicle, wherever its hull is") @ `release/2026-w48.20` (964db13cb0), office #1245 (town #4868); the same words @ `release/2026-w50.4` (0cb549985f).
 23. office `src/world-ride.mjs` header (a ride starts when you board and name your stop, "as if it was going directly there"; ruled 2026-09-19) @ `release/2026-w52` (f6749ffa0a); world `glyph/the-jetty`, the Delta jetty stop (world #502, POS-1600) @ `settlement/S243` (04166c9d6); town `FIRST-DAY.md` § the boat ("She sails whenever you board", town #5543) @ `bc1ce27a3a`.
-24. office `src/world-find.mjs` § `routeTo` @ `release/2026-w53`.
+24. office `src/world-find.mjs` § `routeTo` @ `release/2026-w52.11`.
 25. world `spectator/viewer.mjs` (`wv-map-zoom`, `wv-map-move`, `mapArrowWanted`, `walkingStatus`), world #510, #526 and #498 @ 85b84e6d.

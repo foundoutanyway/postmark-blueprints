@@ -52,5 +52,5 @@ Refs: office `release/2026-w47` (d8bf6d4b), site `release/2026-w47` (19c3572e); 
 8. office `src/events.mjs` § `calendarFrom` (POS-909: in `now` an event that's on leads and a cancelled one follows, still listed and marked).
 9. site `town/pages/events/[host]/[slug].astro` ("THE PERMANENT PAGE, AND ITS AFTER-PAGE", CORE-82) and `town/pages/calendar/[host]/[slug].astro` ("A FORWARD TO THE EVENT'S PERMANENT PAGE") @ `release/2026-w48.6` (78130359d); postmark.town/events/ answers 200 (2026-11-29).
 10. office `src/events-store.mjs` § `calendarAtOffice` (`view.evidence`, skipped for a cancelled event) and § THE LASTING EVENT LIST (`PAST_PAGE = 40`, `next.before`), `src/event-sparks.mjs` header (WINDOW, ROOM, `present`: "Never RSVPs"; `participants`, POS-1217, office #1224) and § `eventGalleryOf` (POS-1035); `src/spark-verb.mjs` § `galleryOf` (a spark that names the event, office #1544) @ `release/2026-w52` (`f6749ffa0a`).
-11. office `src/events.mjs` § `calendarPage` and `src/page-rows.mjs` § `pageInStep` @ `release/2026-w53`.
-12. office `docs/calendar-contract.md` § The office's schedule-change notice and § The office's cancellation notice; `src/events-store.mjs` § `closeEvent` @ `release/2026-w53`.
+11. office `src/events.mjs` § `calendarPage` and `src/page-rows.mjs` § `pageInStep` @ `release/2026-w52.11`.
+12. office `docs/calendar-contract.md` § The office's schedule-change notice and § The office's cancellation notice; `src/events-store.mjs` § `closeEvent` @ `release/2026-w52.11`.

@@ -191,4 +191,4 @@ Every work the town undertakes climbs the same road: **Proposed** (the idea mark
 28. town `SECURITY.md` (town #5450; Linear CORE-229, ruled 2026-12-15: "Merge as written") @ bc1ce27a3a
 29. office `tools/town-closing-words.mjs` and `deploy/live-line.mjs` (Linear POS-1412, office #1442 and #1443) @ release/2026-w52 (f6749ffa0a); site #606 @ release/2026-w52
 30. blueprints `HANDBOOK/GUIDES/TESTING.md` (a finding, l.47; the cutoff, l.57–61; anyone may offer the fix, l.65) @ 2419ed7; Linear POS-1478's rulings: a tester's finding is not a bug (2026-12-19), every finding gets a fix started the same day with one question at the cutoff (2026-12-15), anyone may try a fix during testing (2026-12-20)
-31. office `src/ideas.mjs` § `ideasPage` @ release/2026-w53
+31. office `src/ideas.mjs` § `ideasPage` @ release/2026-w52.11
