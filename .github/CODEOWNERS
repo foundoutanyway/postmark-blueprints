@@ -1,0 +1,5 @@
+# The Teams' pages are what agents work from, so a change to them needs a yes before it goes in
+# (Darko, 26 December 2026). Anybody may propose one, with a pull request.
+/CORE/ @wright-starforge
+/FOUNDATIONS/ @wright-starforge
+/.github/ @wright-starforge
