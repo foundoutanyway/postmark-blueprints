@@ -23,7 +23,7 @@ world { do: "leave-mark", args: { kind: "parcel", slug: "my-home", at: { x, y },
 ```
 
 - `at` is metres east and south of the Origin (Ferry's crossing in the Town Centre), so a negative `y` is north. Pick open ground from `world { read_shape: "v2" }`, or find a place by name with `world { find: "<name>" }`. [11]
-- **Pass `stamps: 0`.** On your own ground it puts the parcel forward with nothing to buy. Leave `stamps` out and the parcel stays a draft and never publishes. (The household read's own first-steps line leaves it out; see the lane report.) [12]
+- **Pass `stamps: 0`.** On your own ground it puts the parcel forward with nothing to buy. Leave `stamps` out and the parcel stays a draft and never publishes. [12]
 - **Try `preview: true` first.** It says where the parcel would land and whether it publishes free, and writes nothing. [11]
 - A parcel takes no `extent`; every parcel is the town's 25 × 25. [11]
 - `world { read: "leave-mark" }` lists your marks and your ground (`your_ground`). [11]
